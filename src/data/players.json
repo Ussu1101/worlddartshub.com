@@ -1139,39 +1139,43 @@
     "country_code": "DE",
     "date_of_birth": "1996-08-16",
     "birthplace": "Strausberg, Brandenburg, Germany",
-    "pdc_order_of_merit_rank": "World No. 20",
+    "pdc_order_of_merit_rank": "World No. 12",
     "current_rank_verified": "November 2026",
     "playing_hand": "Right-handed",
     "walk_on_song": "Another Brick in the Wall (Part 2) by Pink Floyd",
     "walk_on_artist": "Pink Floyd",
     "walk_on_atmosphere": "Classic rock anthem with thunderous crowd singalongs to the iconic guitar riffs and chorus, accompanied by German flags throughout the arena.",
-    "career_overview": "Martin Schindler has emerged as Germany's leading professional darts player and a consistent European Tour champion. Capturing premier PDC European Tour titles at the 2024 International Darts Open in Riesa and the 2024 Swiss Darts Trophy in Basel, Schindler's metronomic precision and disciplined rhythm have established him as Germany's highest-ranked competitor on the PDC Order of Merit and a seeded star at Alexandra Palace.",
+    "career_overview": "Martin Schindler made history in November 2026 by becoming the first German player to win a PDC major, beating Kevin Doets 11–8 in the Players Championship Finals final at Minehead — coming from 4–0 and 7–4 down — weeks after becoming the first German to reach a major final at the European Championship in Dortmund. The £130,000 title lifted him to a career-high world No. 12 and made him the 12th seed for the 2027 World Championship at Alexandra Palace. He won the title the hard way, beating Charlie Manby, Cameron Menzies, Gabriel Clemens, Niels Zonneveld and Tommy Morris on the way to the final. Before that breakthrough, Schindler had built his name as Germany's leading professional and a three-time European Tour champion, winning the 2024 International Darts Open in Riesa, the 2024 Swiss Darts Trophy in Basel and the 2025 Austrian Darts Open, with the metronomic precision and disciplined rhythm that earned him the nickname 'The Wall'.",
     "major_pdc_titles": [
+      "Players Championship Finals Champion (2026 — first German to win a PDC major)",
+      "European Championship Finalist (2026 — first German to reach a PDC major final)",
       "International Darts Open Champion (2024 - Riesa)",
       "Swiss Darts Trophy Champion (2024 - Basel)",
+      "Austrian Darts Open Champion (2025)",
       "PDC World Cup of Darts Semi-Finalist (with Germany)",
       "German Darts Grand Prix Finalist (2022)",
       "Multiple PDC Development Tour Titles"
     ],
     "world_championship_record": {
       "debut_year": "2018",
-      "best_finish": "Third Round (2023, 2024, 2025)",
-      "total_appearances": 6,
-      "matches_played": 10,
-      "matches_won": 4,
+      "best_finish": "Third Round (2023, 2024, 2026)",
+      "total_appearances": 7,
+      "matches_played": 12,
+      "matches_won": 5,
       "history_highlights": [
         "2023: Third Round (led eventual champion Michael Smith 3-1 in sets in a classic Ally Pally thriller)",
         "2024: Third Round (defeated Jermaine Wattimena before falling 3-4 to Scott Williams in a sudden-death contest)",
-        "2025: Third Round seeded contender"
+        "2026: Third Round (13th seed; beat Stephen Burton 3-1 and Keane Barry 3-0, then lost 0-4 to Ryan Searle)"
       ]
     },
     "career_prize_money": {
       "official_pdc_earnings": "£350,000+ (Two-year rolling PDC Order of Merit ranking funds)",
-      "order_of_merit_contribution": "Ranked #20 on the provisional PDC Order of Merit (Germany's highest-ranked professional)",
+      "order_of_merit_contribution": "Ranked #12 on the PDC Order of Merit (Germany's highest-ranked professional, career-high after winning the 2026 Players Championship Finals)",
       "financial_note": "Official PDC ranking prize money only. Commercial sponsorships, equipment royalties, and exhibition appearances are separate."
     },
-    "nine_darters_televised": 0,
+    "nine_darters_televised": 1,
     "notable_nine_darters": [
+      "2024 Hungarian Darts Trophy — first German to hit a nine-darter on stage (third round vs Stephen Bunting)",
       "PDC ProTour floor events (multiple 9-darters in Players Championship tournaments)"
     ],
     "equipment": {
@@ -1187,10 +1191,10 @@
     },
     "playing_style": "Compact, repeatable throwing mechanics with deliberate pre-shot rhythm, aggressive Treble-20 scoring, and reliable finishes on Double 16 and Double 8.",
     "tier": "A",
-    "last_verified": "2026-11-06",
+    "last_verified": "2026-11-30",
     "status": "verified",
     "walk_on_stage_note": "Pink Floyd's 'Another Brick in the Wall' provides a steady, disciplined tempo as Germany's number one star marches to the oche.",
-    "financial_context": "Schindler's earnings curve has risen sharply through breakthrough European Tour victories in Germany, providing consistent six-figure Order of Merit stability.",
+    "financial_context": "Schindler's earnings curve jumped again in November 2026, when the £130,000 Players Championship Finals winner's prize — the biggest payday of his career and the first major title won by a German — lifted him to a career-high world No. 12, on top of his breakthrough European Tour victories.",
     "key_rivals": [
       "raymond-van-barneveld",
       "luke-humphries",
@@ -1199,8 +1203,12 @@
     ],
     "bespoke_faqs": [
       {
+        "q": "Has Martin Schindler won a PDC major title?",
+        "a": "Yes. Schindler won the 2026 Players Championship Finals, beating Kevin Doets 11–8 in the final at Minehead on 29 November 2026 to become the first German player to win a PDC major. He came from 4–0 and 7–4 down to take the £130,000 winner's prize, and the title lifted him to a career-high world No. 12."
+      },
+      {
         "q": "What are Martin Schindler's breakthrough European Tour tournament titles?",
-        "a": "Schindler won his first European Tour title at the 2024 International Darts Open in Riesa, defeating Gerwyn Price 8–5 in the final, before capturing the 2024 Swiss Darts Trophy in Basel."
+        "a": "Schindler won his first European Tour title at the 2024 International Darts Open in Riesa, defeating Gerwyn Price 8–5 in the final, before capturing the 2024 Swiss Darts Trophy in Basel. He added a third European Tour title at the 2025 Austrian Darts Open."
       },
       {
         "q": "When did Martin Schindler become the German number one darts player?",
