@@ -7,7 +7,7 @@ import VerificationBadge from '../../components/VerificationBadge.astro';
 import oomData from '../../data/order-of-merit.json';
 
 const pageTitle = "PDC Order of Merit Explained: Rankings & Seedings";
-const pageDescription = "Guide to the PDC Order of Merit: how the 2-year rolling prize money system works, seedings cut-offs and the provisional top 32.";
+const pageDescription = "Guide to the PDC Order of Merit: how the 2-year rolling prize money system works, seedings cut-offs and the confirmed top 32.";
 const siteUrl = "https://worlddartshub.com";
 
 const breadcrumbItems = [
@@ -30,7 +30,7 @@ const faqItems = [
   },
   {
     q: "When do the seeds lock for the World Championship?",
-    a: "The final top-32 seeded positions lock after the Players Championship Finals in late November. See the current table on this page for the latest positions."
+    a: "The final top-32 seeded positions locked after the Players Championship Finals (27–29 November 2026). The table on this page shows the locked top 32."
   },
   {
     q: "What happens to the rankings after the World Championship?",
@@ -49,7 +49,7 @@ const oomSchema = {
       "url": `${siteUrl}/tournament/order-of-merit/`,
       "mainEntity": {
         "@type": "ItemList",
-        "name": "PDC Order of Merit Provisional Top Seeds Snapshot",
+        "name": "PDC Order of Merit Top Seeds Snapshot (Seed-Locked)",
         "numberOfItems": oomData.provisional_rankings.length,
         "itemListElement": oomData.provisional_rankings.map((item) => ({
           "@type": "ListItem",
@@ -90,18 +90,17 @@ const oomSchema = {
     <div class="container">
       <div class="badge-group">
         <span class="badge badge-accent">2-YEAR ROLLING WORLD RANKINGS</span>
-        <span class="badge">PROVISIONAL SNAPSHOT</span>
+        <span class="badge">SEED-LOCKED</span>
       </div>
       <h1>PDC Order of Merit & World Championship Seedings</h1>
       <p class="hero-lead">
-        The official currency of professional darts. Understand how the 24-month prize money system operates, why World Championship earnings make or break careers, and inspect the provisional top 32 seeds.
+        The official currency of professional darts. Understand how the 24-month prize money system operates, why World Championship earnings make or break careers, and inspect the confirmed top 32 seeds.
       </p>
 
       <div class="hero-meta-bar">
         <VerificationBadge 
-          status={oomData.status} 
-          lastVerified={oomData.last_verified} 
-          source={oomData.source} 
+          verifiedDate="30 November 2026" 
+          topic="PDC Order of Merit & World Championship Seedings" 
         />
         <div class="stat-pill">
           <span class="stat-label">Ranking Window</span>
@@ -152,7 +151,7 @@ const oomSchema = {
               <strong>World Ranking:</strong> A player's position (#1 to #128+) on the main two-year Order of Merit based on accumulated prize money across all ranking events.
             </li>
             <li>
-              <strong>Tournament Qualification:</strong> Earning entry into the 128-player World Championship field. Achieved either through the main Order of Merit (top 32), the one-year ProTour Order of Merit (next 32), or international qualifying pathways (remaining 64).
+              <strong>Tournament Qualification:</strong> Earning entry into the 128-player World Championship field. Achieved either through the main Order of Merit (top 40), the one-year ProTour Order of Merit (next 40), or international qualifying pathways (48 places).
             </li>
             <li>
               <strong>Tournament Seeding:</strong> Only the <strong>Top 32 players</strong> on the main Order of Merit at the late November cutoff receive seeded status in the official tournament bracket.
@@ -168,18 +167,18 @@ const oomSchema = {
 
       <!-- Provisional Top 16 Rankings Table -->
       <section class="content-section">
-        <h2>Provisional Top 16 Seeds &amp; Ranking Snapshot</h2>
+        <h2>Top 16 Seeds &amp; Ranking Snapshot (Seed-Locked)</h2>
         
         <div class="callout notice-callout">
-          <h4>⚠️ Provisional Ranking Snapshot (Top 16 Spotlight)</h4>
+          <h4>✅ Seed-Locked Ranking Snapshot (Top 16 Spotlight)</h4>
           <p>
-            The table below highlights the <strong>Top 16 seeds as of October 2026</strong>. Final seedings (Positions 1 through 32) will be locked only after the qualifying cutoff in late November 2026.
+            The table below highlights the <strong>Top 16 seeds, seed-locked on 30 November 2026</strong>. Final seedings (Positions 1 through 32) locked after the Players Championship Finals (27–29 November 2026).
           </p>
           <div class="notice-meta-grid">
-            <div><strong>Snapshot Date:</strong> October 2026</div>
+            <div><strong>Snapshot Date:</strong> 30 November 2026</div>
             <div><strong>Last Verified:</strong> {oomData.last_verified}</div>
             <div><strong>Official Source:</strong> <a href={oomData.source_url} target="_blank" rel="noopener noreferrer">{oomData.source}</a></div>
-            <div><strong>Qualifying Cutoff:</strong> Players Championship Finals (Late November 2026)</div>
+            <div><strong>Seed-Locked:</strong> Players Championship Finals (27–29 November 2026)</div>
           </div>
           <p class="notice-sub">
             Rankings fluctuate weekly with every European Tour and Players Championship event. Defending prize money won 24 months ago drops off each player's rolling tally.
@@ -299,7 +298,7 @@ const oomSchema = {
       <div class="sidebar-widget">
         <h3 class="widget-title">Player Dossiers</h3>
         <ul class="widget-list">
-          <li><a href="/players/luke-humphries/">Luke Humphries (World #1)</a></li>
+          <li><a href="/players/luke-littler/">Luke Littler (World No. 1)</a></li>
           <li><a href="/players/michael-van-gerwen/">Michael van Gerwen (3x Champion)</a></li>
           <li><a href="/players/luke-littler/">Luke Littler (2024 Finalist)</a></li>
           <li><a href="/players/michael-smith/">Michael Smith (2023 Champion)</a></li>
