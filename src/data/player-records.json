@@ -1,6 +1,6 @@
 {
   "title": "PDC World Darts Championship All-Time Records, 9-Darters & 180 Benchmarks",
-  "last_verified": "2026-10-03",
+  "last_verified": "2026-12-02",
   "status": "confirmed",
   "source": "PDC Official Historical Archives, Darts Database & Official Tournament Records",
   "world_championship_records": {
@@ -22,6 +22,7 @@
     ],
     "tournament_180_milestones": {
       "tournament_records": [
+        { "year": 2026, "total_180s": 1127, "notes": "Record set across 127 matches; Luke Littler led individual standings with 73" },
         { "year": 2024, "total_180s": 914, "notes": "Record set across 95 matches; Luke Humphries led individual standings with 73" },
         { "year": 2023, "total_180s": 901, "notes": "Historic first tournament to surpass 900 maximum 180s" },
         { "year": 2019, "total_180s": 880, "notes": "Previous milestone record" }
