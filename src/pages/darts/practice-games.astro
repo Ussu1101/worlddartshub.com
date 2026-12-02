@@ -1,0 +1,282 @@
+---
+// src/pages/darts/practice-games.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import VerificationBadge from '../../components/VerificationBadge.astro';
+
+const pageTitle = "Best Darts Practice Games: Cricket, Shanghai, Killer & Around the Clock";
+const pageDescription = "Four darts practice games that build real skills: Cricket, Around the Clock, Shanghai and Killer — rules, scoring and what each game trains.";
+const siteUrl = "https://worlddartshub.com";
+const canonicalUrl = `${siteUrl}/darts/practice-games/`;
+
+const breadcrumbItems = [
+  { name: 'Darts Knowledge', url: '/darts/rules/' },
+  { name: 'Practice Games' }
+];
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": pageTitle,
+  "description": pageDescription,
+  "url": canonicalUrl,
+  "author": { "@type": "Organization", "name": "World Darts Hub Editorial Team" },
+  "publisher": { "@type": "Organization", "name": "World Darts Hub", "url": siteUrl }
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the best darts game for practising alone?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Around the Clock is the best solo practice game: you work through every number 1 to 20 in order, which builds board navigation and accuracy across the whole board. Shanghai also works solo and adds scoring pressure, since hitting a single, double and treble of the same number in one visit wins the game instantly." }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a Shanghai in darts?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A Shanghai is hitting the single, the double and the treble of the same number in one three-dart visit, in any order. In the game of Shanghai, doing it on the round's number wins the game immediately. The most famous Shanghai in professional darts is the 120 checkout: treble 20, single 20 and double 20." }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you win a game of Killer darts?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Each player starts with three lives and a number of their own. You become a Killer by hitting the double of your own number, then each hit on an opponent's double takes one of their lives. The last player with at least one life left wins." }
+    },
+    {
+      "@type": "Question",
+      "name": "How many players do you need for Killer darts?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Killer is a group game for three or more players and works best with three to eight. Each player needs their own number, so with two players it becomes a simple duel, while larger groups make the elimination race far more tactical." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Cricket or 501 better for practice?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Both train different skills. Cricket builds grouping and accuracy across the numbers 15 to 20 and the bull, plus tactical thinking about when to score and when to close. 501 builds scoring power, checkout maths and finishing on doubles. Practising both makes you a more complete player." }
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonicalUrl={canonicalUrl}
+  schema={[articleSchema, faqSchema]}
+>
+  <Breadcrumbs items={breadcrumbItems} />
+
+  <header class="page-header">
+    <div class="container">
+      <div class="badge-row">
+        <span class="badge badge-accent">DARTS ESSENTIALS</span>
+        <span class="badge">PRACTICE GAMES</span>
+      </div>
+      <h1>Darts Practice Games: Cricket, Shanghai, Killer &amp; Around the Clock</h1>
+      <p class="lead-text">Throwing three darts at treble 20 for an hour feels like practice, but it trains only one skill. These four games force you to move around the board, hit doubles under pressure, and think tactically — and they are the games you will actually play on a pub or league night.</p>
+    </div>
+  </header>
+
+  <div class="container content-layout">
+    <main class="main-column">
+      <VerificationBadge verifiedDate="2 December 2026" topic="Darts Practice Games" />
+
+      <section class="content-card">
+        <p>Each game below trains something different. Cricket teaches grouping and tactics, Around the Clock teaches board navigation, Shanghai teaches accuracy across every number, and Killer teaches doubles under elimination pressure. Pick the game that matches the weakness you want to fix — or rotate through all four across the week.</p>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Game</th>
+                <th>Players</th>
+                <th>What it trains</th>
+                <th>Time</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Cricket</strong></td>
+                <td>2+</td>
+                <td>Grouping, tactics, closing numbers</td>
+                <td>10–20 min</td>
+              </tr>
+              <tr>
+                <td><strong>Around the Clock</strong></td>
+                <td>1+</td>
+                <td>Board navigation, all-number accuracy</td>
+                <td>5–15 min</td>
+              </tr>
+              <tr>
+                <td><strong>Shanghai</strong></td>
+                <td>1+</td>
+                <td>Singles, doubles &amp; trebles on every number</td>
+                <td>15–30 min</td>
+              </tr>
+              <tr>
+                <td><strong>Killer</strong></td>
+                <td>3–8</td>
+                <td>Doubles under elimination pressure</td>
+                <td>15–30 min</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2>1. Cricket — The Tactical Classic</h2>
+        <p>Cricket is the most popular casual and league game in North America, and the best game in darts for learning tactics. Only seven targets count: the numbers <strong>20, 19, 18, 17, 16, 15 and the bullseye</strong>. You close a number with three marks on it — a single counts as one mark, a double as two, a treble as three — and once you have closed a number you score points on it until your opponent closes it too.</p>
+        <p>You win by closing all seven targets while holding at least as many points as your opponent. That creates the game's central decision on every visit: score points on an open number, or close a number to stop your opponent scoring on it. Points protect you, but closing wins the game.</p>
+        <p>We do not repeat the full rules here — our complete <a href="/darts/how-to-play-cricket/">How to Play Cricket Darts Guide</a> covers the scoring notation, a full worked example game, and the Cut-Throat, No-Score and Scram variants.</p>
+        <p><strong>What Cricket trains:</strong> tight grouping on the big trebles, switching targets mid-visit, and thinking one move ahead — the same judgement you need when choosing a checkout route in 501.</p>
+      </section>
+
+      <AdSlot position="in-article" />
+
+      <section class="content-card">
+        <h2>2. Around the Clock — Board Navigation</h2>
+        <p>Around the Clock is the simplest practice game in darts, and the one every beginner should play first. Throw at the numbers <strong>1 through 20 in order</strong>, then finish on the bullseye. You move to the next number only when you hit the current one.</p>
+        <ul>
+          <li><strong>Singles version (beginners):</strong> any hit in the number — single, double or treble — moves you on. A useful benchmark in an untimed session is completing all 20 numbers in 24 darts or fewer.</li>
+          <li><strong>Doubles version (intermediate):</strong> you must hit the double of each number to advance. This is a ruthless doubles workout — far harder than it sounds.</li>
+          <li><strong>Trebles version (advanced):</strong> only a treble moves you on. Expect a long game; that is the point.</li>
+        </ul>
+        <p><strong>What it trains:</strong> accuracy in every area of the board, not just the 20 bed. Most players can hit treble 20 but fall apart on 18s, 13s and the low numbers — Around the Clock exposes exactly that. We use it as the warm-up in our <a href="/darts/practice-routines/">Practice Routines Guide</a>, where it opens every 20-minute session.</p>
+      </section>
+
+      <section class="content-card">
+        <h2>3. Shanghai — The Instant-Win Game</h2>
+        <p>Shanghai turns Around the Clock into a scoring race with a sudden-death twist. Played over rounds numbered 1 to 7 (short game) or 1 to 20 (full game), each round has one target number — round 1 is the 1s, round 2 the 2s, and so on. Only darts landing in the round's number score: a single is worth the number, a double twice it, and a treble three times it. Darts anywhere else score nothing.</p>
+        <p>The twist is the <strong>Shanghai</strong> itself: hit the single, the double <em>and</em> the treble of the round's number in one three-dart visit — in any order — and you win the game immediately, whatever the scores. If nobody manages a Shanghai, the highest total after the final round wins.</p>
+        <p>The name comes from professional darts, where a Shanghai is a single, double and treble of the same number in one visit. The most famous is the 120 checkout — treble 20, single 20, double 20 — explained in full in our <a href="/darts/shanghai-finish-in-darts/">Shanghai Finish Guide</a>.</p>
+        <p><strong>What Shanghai trains:</strong> accuracy on every number including the low ones, switching between single, double and treble rings, and scoring under a sudden-death threat — because one visit from your opponent can end the game at any moment.</p>
+        <p><strong>House-rule tip:</strong> agree before you start whether a Shanghai wins outright (the standard rule) or only scores a bonus, and whether missing the round's number with all three darts halves your total — a common penalty variant that keeps trailing players honest.</p>
+      </section>
+
+      <section class="content-card">
+        <h2>4. Killer — The Group Elimination Game</h2>
+        <p>Killer is the best game in darts for a group of three or more, and the most fun way to practise doubles. There are no points — only lives.</p>
+        <ol>
+          <li><strong>Draw your number.</strong> Each player throws one dart with their weaker hand; the number it lands in is theirs for the game. If a number is already taken, throw again.</li>
+          <li><strong>Three lives each.</strong> Write every player's name, number and three lives on the scoreboard.</li>
+          <li><strong>Become a Killer.</strong> On your turn, throw three darts at the double of your own number. Hit it once and you are a Killer. Until then you cannot take anyone's lives.</li>
+          <li><strong>Take lives.</strong> As a Killer, every dart you land in an opponent's double takes one of their lives. A player with no lives left is out.</li>
+          <li><strong>Careful — your own double is dangerous.</strong> Once you are a Killer, hitting your own double costs you one of your own lives.</li>
+          <li><strong>Last player standing wins.</strong></li>
+        </ol>
+        <p><strong>What Killer trains:</strong> doubles under genuine pressure, because every dart either earns you Killer status, takes a life, or costs you one. It is the closest a practice game gets to the feeling of throwing match darts at a double. Common variants: five lives for a longer game, three hits on your own double to become a Killer, or trebles instead of doubles for stronger players.</p>
+      </section>
+
+      <section class="content-card">
+        <h2>More Group Games for Practice Night</h2>
+        <p>If your group wants more, our <a href="/darts/practice-routines/">Practice Routines Guide</a> has a full Pairs / Multiplayer section with three more competitive games: the <strong>170 Shootout</strong> (both players race to check out the highest finish in darts), the <strong>Bermuda Triangle</strong> (a 12-round points game with a score-halving penalty for a scoreless turn), and <strong>Double-In, Double-Out 301</strong> in the World Grand Prix format.</p>
+        <p>For structured solo training between game nights, the same guide covers scoring drills, checkout practice and a 20-minute daily plan — games build the skills, drills sharpen them.</p>
+      </section>
+
+      <section class="content-card faq-section">
+        <h2>Frequently Asked Questions</h2>
+          <div class="faq-item">
+            <h3>What is the best darts game for practising alone?</h3>
+            <p><strong>Around the Clock</strong> is the best solo practice game: you work through every number 1 to 20 in order, which builds board navigation and accuracy across the whole board. Shanghai also works solo and adds scoring pressure, since hitting a single, double and treble of the same number in one visit wins the game instantly.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What is a Shanghai in darts?</h3>
+            <p>A Shanghai is hitting the <strong>single, the double and the treble of the same number in one three-dart visit</strong>, in any order. In the game of Shanghai, doing it on the round's number wins the game immediately. The most famous Shanghai in professional darts is the 120 checkout: treble 20, single 20 and double 20.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How do you win a game of Killer darts?</h3>
+            <p>Each player starts with <strong>three lives</strong> and a number of their own. You become a Killer by hitting the double of your own number, then each hit on an opponent's double takes one of their lives. The <strong>last player with at least one life left</strong> wins.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How many players do you need for Killer darts?</h3>
+            <p>Killer is a group game for <strong>three or more players</strong> and works best with three to eight. Each player needs their own number, so with two players it becomes a simple duel, while larger groups make the elimination race far more tactical.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Is Cricket or 501 better for practice?</h3>
+            <p>Both train different skills. Cricket builds grouping and accuracy across the numbers 15 to 20 and the bull, plus tactical thinking about when to score and when to close. 501 builds scoring power, checkout maths and finishing on doubles. Practising both makes you a more complete player.</p>
+          </div>
+      </section>
+
+      <section class="content-card">
+        <h2>Related Guides</h2>
+        <div class="links-grid">
+          <a href="/darts/how-to-play-cricket/" class="link-card">
+            <strong>How to Play Cricket Darts</strong>
+            <span>Full Cricket rules, scoring and strategy.</span>
+          </a>
+          <a href="/darts/practice-routines/" class="link-card">
+            <strong>Darts Practice Routines</strong>
+            <span>Drills, multiplayer games and a 20-minute plan.</span>
+          </a>
+          <a href="/darts/shanghai-finish-in-darts/" class="link-card">
+            <strong>Shanghai Finish Explained</strong>
+            <span>The classic 120 checkout in detail.</span>
+          </a>
+          <a href="/darts/how-to-play-darts/" class="link-card">
+            <strong>How to Play Darts</strong>
+            <span>Beginner's guide to 501, setup and scoring.</span>
+          </a>
+          <a href="/darts/checkout-chart/" class="link-card">
+            <strong>501 Checkout Chart</strong>
+            <span>Every standard finish from 170 down.</span>
+          </a>
+          <a href="/darts/rules/" class="link-card">
+            <strong>Official Darts Rules</strong>
+            <span>Board setup, scoring and the laws of 501.</span>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-header {
+    background: linear-gradient(135deg, #0c1a2c 0%, #1e293b 100%);
+    color: #fff;
+    padding: 3rem 0;
+    margin-bottom: 2rem;
+    border-bottom: 3px solid var(--color-brand-accent, #c99700);
+  }
+  .badge-row { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: wrap; }
+  .badge {
+    background: rgba(255, 255, 255, 0.15); color: #f8fafc; font-size: 0.75rem;
+    font-weight: 700; padding: 0.25rem 0.6rem; border-radius: 4px;
+    letter-spacing: 0.05em; text-transform: uppercase;
+  }
+  .badge-accent { background: var(--color-brand-accent, #c99700); color: #0c1a2c; }
+  .page-header h1 { font-size: 2.25rem; font-weight: 800; margin: 0 0 1rem; line-height: 1.2; color: #fff; }
+  .lead-text { font-size: 1.15rem; line-height: 1.6; color: #cbd5e1; max-width: 800px; margin: 0; }
+  .content-layout { margin-bottom: 4rem; }
+  .main-column { display: flex; flex-direction: column; gap: 2rem; }
+  .content-card {
+    background: #fff; border: 1px solid #e2e8f0; border-radius: 8px;
+    padding: 2rem; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+  .content-card h2 {
+    font-size: 1.6rem; font-weight: 700; color: #0f172a; margin-top: 0;
+    margin-bottom: 1.25rem; border-bottom: 2px solid #f1f5f9; padding-bottom: 0.75rem;
+  }
+  .content-card h3 { font-size: 1.25rem; font-weight: 700; color: #1e293b; margin: 1.5rem 0 0.75rem; }
+  .content-card p { color: #334155; line-height: 1.7; margin-bottom: 1rem; }
+  .content-card ul, .content-card ol { margin: 1rem 0 1.5rem 1.5rem; color: #334155; line-height: 1.7; }
+  .content-card li { margin-bottom: 0.4rem; }
+  .table-responsive { overflow-x: auto; margin: 1.5rem 0; }
+  .data-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  .data-table th, .data-table td { padding: 0.85rem 1rem; border: 1px solid #e2e8f0; text-align: left; }
+  .data-table th { background: #0f172a; color: #fff; font-weight: 700; }
+  .data-table tr:nth-child(even) { background: #f8fafc; }
+  .faq-item { border-bottom: 1px solid #e2e8f0; padding: 1.25rem 0; }
+  .faq-item:last-child { border-bottom: none; padding-bottom: 0; }
+  .faq-item h3 { margin: 0 0 0.5rem; font-size: 1.15rem; }
+  .faq-item p { margin: 0; color: #475569; }
+  .links-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; margin-top: 1rem; }
+  @media (min-width: 600px) { .links-grid { grid-template-columns: 1fr 1fr; } }
+  .link-card {
+    display: block; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px;
+    padding: 1rem; text-decoration: none; transition: all 0.2s ease;
+  }
+  .link-card:hover { border-color: var(--color-brand-primary, #0c1a2c); transform: translateY(-2px); }
+  .link-card strong { display: block; color: #0f172a; font-size: 0.95rem; margin-bottom: 0.25rem; }
+  .link-card span { display: block; color: #64748b; font-size: 0.85rem; line-height: 1.4; }
+</style>

@@ -1,0 +1,450 @@
+---
+// src/pages/tournament/pdc-q-school.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import VerificationBadge from '../../components/VerificationBadge.astro';
+import AdSlot from '../../components/AdSlot.astro';
+
+const pageTitle = "PDC Q-School 2027: Dates, Venues, Entry Fee & How Tour Cards Are Won";
+const pageDescription = "PDC Q-School 2027, 4–10 January at Arena MK Milton Keynes and Wunderland Kalkar: entry deadline 28 December 2026, £475 entry, First Stage and Final Stage format, and how two-year Tour Cards are won.";
+const siteUrl = "https://worlddartshub.com";
+const canonicalUrl = `${siteUrl}/tournament/pdc-q-school/`;
+
+const breadcrumbItems = [
+  { name: 'Home', url: '/' },
+  { name: 'Tournaments', url: '/tournament/pdc-majors-explained/' },
+  { name: 'PDC Q-School 2027', url: '/tournament/pdc-q-school/' }
+];
+
+const faqItems = [
+  {
+    q: "When is PDC Q-School 2027?",
+    a: "PDC Q-School 2027 runs from Sunday 4 January to Saturday 10 January 2027. First Stage is 4–6 January and Final Stage is 7–10 January, with the UK and European schools running at the same time."
+  },
+  {
+    q: "Where is PDC Q-School 2027 held?",
+    a: "UK Qualifying School is held at Arena MK in Milton Keynes, England, and European Qualifying School is held at Wunderland Kalkar in Germany. Both schools run simultaneously from 4 to 10 January 2027."
+  },
+  {
+    q: "What is the entry deadline for PDC Q-School 2027?",
+    a: "Entries close at 14:00 GMT on Monday 28 December 2026. Entries are made online through the PDC Entry System, and new players must register first — the PDC says verification can take up to 48 hours, so do not leave registration to the last day."
+  },
+  {
+    q: "How much does it cost to enter PDC Q-School 2027?",
+    a: "Entry costs £475 + VAT for UK Qualifying School and £475 for European Qualifying School. Both fees include the Darts Regulation Authority (DRA) sanction fee."
+  },
+  {
+    q: "How do players win a Tour Card at Q-School?",
+    a: "The last two players left standing on each day of Final Stage at both the UK and European schools win a two-year PDC Tour Card — 16 direct cards across the four days. The remaining Tour Cards go to the top players on the UK and European Final Stage Ranking Lists, split pro-rata. The exact number of ranking-list cards for 2027 has not been published by the PDC."
+  },
+  {
+    q: "Who can enter PDC Q-School 2027?",
+    a: "Any player aged 16 or over on 4 January 2027 can enter. Players from the UK, Republic of Ireland and Gibraltar compete in the UK school; players from all other European nations compete in the European school; players from other nations may choose which school to enter."
+  }
+];
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": `${canonicalUrl}#article`,
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": `${siteUrl}/#website`,
+        "name": "World Darts Hub",
+        "url": siteUrl
+      },
+      "headline": pageTitle,
+      "description": pageDescription,
+      "url": canonicalUrl,
+      "inLanguage": "en-GB",
+      "datePublished": "2026-12-02T00:00:00+00:00",
+      "dateModified": "2026-12-02T00:00:00+00:00",
+      "mainEntityOfPage": canonicalUrl,
+      "publisher": {
+        "@type": "Organization",
+        "name": "World Darts Hub",
+        "url": siteUrl
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${canonicalUrl}#breadcrumb`,
+      "itemListElement": breadcrumbItems.map((item, index) => ({
+        "@type": "ListItem",
+        "position": index + 1,
+        "name": item.name,
+        "item": item.url ? `${siteUrl}${item.url}` : canonicalUrl
+      }))
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${canonicalUrl}#faq`,
+      "mainEntity": faqItems.map(item => ({
+        "@type": "Question",
+        "name": item.q,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": item.a
+        }
+      }))
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDescription}
+  schema={articleSchema}
+  canonicalUrl={canonicalUrl}
+>
+  <Breadcrumbs items={breadcrumbItems} />
+
+  <header class="page-header">
+    <div class="container">
+      <div class="badge-row">
+        <span class="badge badge-accent">PDC QUALIFYING SCHOOL</span>
+        <span class="badge">4–10 JANUARY 2027</span>
+        <span class="badge badge-outline">MILTON KEYNES &amp; KALKAR</span>
+      </div>
+      <h1>PDC Q-School 2027: Dates, Venues, Entry Fee &amp; How Tour Cards Are Won</h1>
+      <p class="lead-text">
+        PDC Qualifying School is the open gateway onto the professional circuit: one week in January, two venues, and a two-year <a href="/tournament/tour-card-explained/">PDC Tour Card</a> as the prize. The 2027 schools run from <strong>4 to 10 January 2027</strong> at Arena MK in Milton Keynes and Wunderland Kalkar in Germany, with entries closing at <strong>14:00 GMT on Monday 28 December 2026</strong>.
+      </p>
+    </div>
+  </header>
+
+  <div class="container content-layout">
+    <main class="main-column">
+      <VerificationBadge verifiedDate="2 December 2026" topic="PDC Qualifying School 2027 Dates, Venues, Entry & Format" />
+
+      <!-- Section 1: Key facts -->
+      <section class="content-card">
+        <h2>Q-School 2027 at a Glance</h2>
+        <p>
+          The 2027 PDC Qualifying Schools will be held from <strong>4 to 10 January 2027</strong>, with simultaneous events taking place in Milton Keynes and Kalkar, as announced by the PDC on 13 October 2026 and confirmed in the <a href="https://www.pdc.tv/news/2026/september/25/european-open-historic-french-event-headline-2027-pdc-calendar/" target="_blank" rel="noopener noreferrer">official PDC 2027 calendar</a>.
+        </p>
+
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Detail</th>
+                <th>UK Qualifying School</th>
+                <th>European Qualifying School</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Venue</strong></td>
+                <td>Arena MK, Milton Keynes, England</td>
+                <td>Wunderland Kalkar, Germany</td>
+              </tr>
+              <tr>
+                <td><strong>Dates</strong></td>
+                <td>4–10 January 2027</td>
+                <td>4–10 January 2027</td>
+              </tr>
+              <tr>
+                <td><strong>Entry fee</strong></td>
+                <td>£475 + VAT (includes DRA sanction fee)</td>
+                <td>£475 (includes DRA sanction fee)</td>
+              </tr>
+              <tr>
+                <td><strong>Entries close</strong></td>
+                <td>14:00 GMT, Monday 28 December 2026</td>
+                <td>14:00 GMT, Monday 28 December 2026</td>
+              </tr>
+              <tr>
+                <td><strong>Who plays here</strong></td>
+                <td>Players from the UK, Republic of Ireland and Gibraltar</td>
+                <td>Players from all other European nations</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Players from nations outside Europe may choose which Qualifying School to enter. Any player aged <strong>16 or over on 4 January 2027</strong> can enter. Entries are made online through the PDC Entry System, and new players must register their details first — the PDC says email verification can take up to 48 hours.
+        </p>
+      </section>
+
+      <!-- Section 2: Format -->
+      <section class="content-card">
+        <h2>Format: First Stage &amp; Final Stage</h2>
+        <p>
+          Both schools follow the same two-stage structure. Each day is a separate knockout tournament, so a bad day does not end a player's week — they return the next morning and start again.
+        </p>
+
+        <h3>First Stage — 4 to 6 January 2027 (best of 9 legs)</h3>
+        <p>
+          Three days of open knockout events at each venue. The <strong>last 16 players each day</strong> progress to Final Stage. Results also count towards a First Stage Ranking List, and any Final Stage places left after the daily qualifiers and exempt players are filled from that ranking list, up to <strong>128 players</strong> per venue.
+        </p>
+
+        <h3>Final Stage — 7 to 10 January 2027 (best of 11 legs)</h3>
+        <p>
+          Four days with <strong>128 players per day at each venue</strong>. If a player wins a Tour Card or withdraws, the First Stage Ranking List is used to top up the field to 128, so ranking points can be awarded from the Last 128 onwards.
+        </p>
+
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Stage</th>
+                <th>Dates</th>
+                <th>Days</th>
+                <th>Format</th>
+                <th>Field</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>First Stage</strong></td>
+                <td>Mon 4 – Wed 6 January 2027</td>
+                <td>3</td>
+                <td>Best of 9 legs</td>
+                <td>Open field; last 16 per day advance</td>
+              </tr>
+              <tr>
+                <td><strong>Final Stage</strong></td>
+                <td>Thu 7 – Sun 10 January 2027</td>
+                <td>4</td>
+                <td>Best of 11 legs</td>
+                <td>128 players per venue, per day</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Section 3: How Tour Cards are won -->
+      <section class="content-card">
+        <h2>How Tour Cards Are Won</h2>
+        <p>
+          The prize is a <strong>two-year PDC Tour Card</strong>, giving the holder full playing rights on the PDC ProTour. Cards are awarded in two ways:
+        </p>
+        <ol>
+          <li>
+            <strong>Direct cards — the last two standing each day.</strong> Under the PDC Ranking Rules, Tour Cards are awarded to the last two players of each day's play in Final Stage at both the UK and European Qualifying Schools. Across four days at two venues, that makes <strong>16 direct Tour Card places</strong>. Once a player has won a Tour Card they take no further part in Final Stage.
+          </li>
+          <li>
+            <strong>Ranking-list cards — the consistent performers.</strong> The remaining Tour Cards go to the players occupying the qualifying positions on the UK and European Final Stage Ranking Lists, allocated on a pro-rata basis between the two schools. Final Stage ranking points are awarded for wins from the Last 64 onwards on each day.
+          </li>
+        </ol>
+        <div class="callout warning-box">
+          <h3>⚠️ Total number of cards for 2027: NOT AVAILABLE</h3>
+          <p>
+            The PDC has not yet published the exact number of ranking-list Tour Cards for 2027. The split of additional cards between the UK and European schools is confirmed ahead of the commencement of Final Stage. This page will be updated when the PDC announces the final allocation.
+          </p>
+        </div>
+        <p>
+          <em>Rule change to note:</em> in previous years only the daily winner of each Final Stage day won a Tour Card. From the 2026 Qualifying School onwards, both finalists on each Final Stage day win a card — doubling the direct places from 8 to 16.
+        </p>
+      </section>
+
+      <!-- Section 4: Who goes straight to Final Stage -->
+      <section class="content-card">
+        <h2>Who Goes Straight to Final Stage?</h2>
+        <p>
+          Not every player has to battle through First Stage. The following players are exempt through to Final Stage (entry is still required):
+        </p>
+        <ul>
+          <li><strong>Players who lost their Tour Card at the end of 2026</strong> — exempt to Final Stage in either the UK or European school.</li>
+          <li><strong>Top 16 from the 2026 Winmau Challenge Tour and Development Tour rankings</strong> who do not already hold a Tour Card for 2027 — free entry, straight to Final Stage.</li>
+          <li><strong>Top eight non-Tour Card holders from the final 2026 Women's Series rankings and PDC Affiliate Tour rankings</strong> — invited to compete at no cost, with the highest-ranked entrant exempt through to Final Stage.</li>
+        </ul>
+        <p>
+          Players who lose their Tour Card at the end of 2026 may also opt to play only Winmau Challenge Tour events in 2027, but must pay the Qualifying School entry fee and inform the PDC in writing.
+        </p>
+      </section>
+
+      <!-- Section 5: What a Tour Card means -->
+      <section class="content-card">
+        <h2>What a Tour Card Means — and What Happens If You Miss Out</h2>
+        <p>
+          A Tour Card is a two-year playing licence. Cardholders play the full PDC ProTour — Players Championship events and European Tour qualifiers — and their prize money counts towards the <a href="/tournament/order-of-merit/">PDC Order of Merit</a>. To keep a card beyond its two years, a player must be inside the world's top 64 at the end of the second season.
+        </p>
+        <p>
+          Players who enter Q-School but do not win a card are eligible for the secondary Winmau Challenge Tour, whose leading players earn Tour Cards of their own. Read our full guide to the <a href="/tournament/tour-card-explained/">PDC Tour Card system</a>, and for the road into the professional game, see <a href="/players/how-to-become-pro/">how to become a professional darts player</a>.
+        </p>
+        <p>
+          Results from Q-School 2027 will be published on pdc.tv as each day's play concludes. The next event on the 2027 calendar after Q-School is the Winmau World Masters in Milton Keynes, 27–31 January 2027.
+        </p>
+      </section>
+
+      <AdSlot slotType="leaderboard" id="q-school-hub-bottom-ad" />
+
+      <!-- Section 6: FAQs -->
+      <section class="content-card faq-section">
+        <h2>Frequently Asked Questions: PDC Q-School 2027</h2>
+        {faqItems.map(item => (
+          <div class="faq-item">
+            <h3>{item.q}</h3>
+            <p>{item.a}</p>
+          </div>
+        ))}
+      </section>
+    </main>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-header {
+    background: linear-gradient(135deg, #0c1a2c 0%, #1e293b 100%);
+    color: #fff;
+    padding: 3rem 0;
+    margin-bottom: 2rem;
+    border-bottom: 3px solid var(--color-brand-accent, #c99700);
+  }
+  .badge-row {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+  }
+  .badge {
+    background: rgba(255, 255, 255, 0.15);
+    color: #f8fafc;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .badge-accent {
+    background: var(--color-brand-accent, #c99700);
+    color: #0c1a2c;
+  }
+  .badge-outline {
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    background: transparent;
+  }
+  .page-header h1 {
+    font-size: 2.25rem;
+    font-weight: 800;
+    margin: 0 0 1rem;
+    line-height: 1.2;
+    color: #fff;
+  }
+  .lead-text {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    color: #cbd5e1;
+    max-width: 820px;
+    margin: 0;
+  }
+  .lead-text a {
+    color: #7dd3fc;
+  }
+  .content-layout {
+    margin-bottom: 4rem;
+  }
+  .main-column {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .content-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+  .content-card h2 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-top: 0;
+    margin-bottom: 1.25rem;
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 0.75rem;
+  }
+  .content-card h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 1.5rem 0 0.75rem;
+  }
+  .content-card p {
+    color: #334155;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+  }
+  .content-card ol, .content-card ul {
+    color: #334155;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+    padding-left: 1.25rem;
+  }
+  .content-card li {
+    margin-bottom: 0.5rem;
+  }
+  .content-card a {
+    color: #0284c7;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .content-card a:hover {
+    color: #0369a1;
+  }
+  .table-responsive {
+    overflow-x: auto;
+    margin: 1.5rem 0;
+  }
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    text-align: left;
+  }
+  .data-table th, .data-table td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  .data-table th {
+    background: #f8fafc;
+    color: #0f172a;
+    font-weight: 700;
+  }
+  .warning-box {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    border-radius: 8px;
+    padding: 1.25rem;
+    margin: 1.5rem 0;
+  }
+  .warning-box h3 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+    color: #92400e;
+  }
+  .warning-box p {
+    color: #78350f;
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+  .faq-section .faq-item {
+    border-bottom: 1px solid #e2e8f0;
+    padding: 1.25rem 0;
+  }
+  .faq-section .faq-item:last-child {
+    border-bottom: none;
+  }
+  .faq-section h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.15rem;
+    color: #0f172a;
+  }
+  .faq-section p {
+    margin: 0;
+    color: #475569;
+  }
+</style>

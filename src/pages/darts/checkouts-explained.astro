@@ -1,0 +1,715 @@
+---
+// src/pages/darts/checkouts-explained.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import VerificationBadge from '../../components/VerificationBadge.astro';
+
+const pageTitle = "Darts Checkouts Explained: How Finishes, Routes & Setup Work";
+const pageDescription = "Checkouts in darts explained: what a checkout is, the Big Fish 170, two-dart finishes, bogey numbers, checkout routes and setup play in 501.";
+const siteUrl = "https://worlddartshub.com";
+const canonicalUrl = `${siteUrl}/darts/checkouts-explained/`;
+
+const breadcrumbItems = [
+  { name: 'Darts Knowledge', url: '/darts/rules/' },
+  { name: 'Checkouts Explained' }
+];
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": pageTitle,
+  "description": pageDescription,
+  "url": canonicalUrl,
+  "author": {
+    "@type": "Organization",
+    "name": "World Darts Hub Editorial Team"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "World Darts Hub",
+    "url": siteUrl
+  }
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a checkout in darts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A checkout is the final scoring combination that reduces a player's remaining score from an outshot to exactly zero, ending on a double or the 50-point inner Bullseye under standard 501 double-out rules."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the highest checkout in darts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The highest possible checkout in 501 darts is 170, known as 'The Big Fish': Treble 20 (60), Treble 20 (60) and the inner Bullseye (50)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the highest two-dart checkout?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The highest two-dart finish is 110, achieved with Treble 20 (60) followed by the inner Bullseye (50)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are bogey numbers in darts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bogey numbers are the seven scores below 170 that cannot be checked out in three darts: 159, 162, 163, 165, 166, 168 and 169."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is setup play in darts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Setup play is scoring with no finish available, aiming to leave a comfortable one-dart or two-dart double — usually 32 (Double 16) or 40 (Double 20) — for the next visit, while avoiding bogey numbers."
+      }
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonicalUrl={canonicalUrl}
+  schema={[articleSchema, faqSchema]}
+>
+  <Breadcrumbs items={breadcrumbItems} />
+
+  <header class="page-header">
+    <div class="container">
+      <div class="badge-row">
+        <span class="badge badge-accent">DARTS EDUCATION</span>
+        <span class="badge">FINISHING EXPLAINED</span>
+      </div>
+      <h1>Darts Checkouts Explained: Finishes, Routes &amp; Setup Play</h1>
+      <p class="lead-text">
+        Every leg of 501 darts ends the same way: on a double. This guide explains what a checkout is, how the famous finishes work, why some scores can never be finished, and how professionals plan their routes to the winning dart.
+      </p>
+    </div>
+  </header>
+
+  <div class="container content-layout">
+    <main class="main-column">
+      <VerificationBadge verifiedDate="2 December 2026" topic="DRA Official Scoring Specifications & Professional PDC Checkout Routes" />
+
+      <!-- Section 1: What is a checkout -->
+      <section class="content-card summary-box">
+        <h2>What Is a Checkout in Darts?</h2>
+        <p>
+          In standard 501 darts, each player starts on 501 and subtracts the score of every visit until they reach exactly zero. The final dart of the leg must land in an <strong>outer double ring</strong> or the <strong>50-point inner Bullseye</strong> (which counts as Double 25) — this is the <strong>double-out rule</strong>. The scoring combination that takes a player from their remaining total to zero is called a <strong>checkout</strong> (also known as an outshot or finish).
+        </p>
+        <p>
+          A checkout can use one, two or three darts. A player on 40 needs a single dart at Double 20 ("Tops"); a player on 100 needs two darts (Treble 20, then Double 20); a player on 170 needs all three. For the full rules of the game, see our <a href="/darts/rules/">official 501 rules guide</a>.
+        </p>
+      </section>
+
+      <!-- Section 2: The Big Fish -->
+      <section class="content-card">
+        <h2>The Big Fish: 170, the Highest Checkout</h2>
+        <p>
+          The highest possible checkout in 501 darts is <strong>170</strong>, nicknamed <strong>"The Big Fish"</strong>. It is the only finish that uses the two highest-scoring darts on the board plus the highest legal finishing double:
+        </p>
+        <div class="fish-diagram">
+          <div class="dart-box">
+            <span class="dart-step">Dart 1</span>
+            <span class="dart-target">Treble 20</span>
+            <span class="dart-pts">60 Points</span>
+            <span class="dart-leaves">Leaves 110</span>
+          </div>
+          <div class="dart-divider">+</div>
+          <div class="dart-box">
+            <span class="dart-step">Dart 2</span>
+            <span class="dart-target">Treble 20</span>
+            <span class="dart-pts">60 Points</span>
+            <span class="dart-leaves">Leaves 50</span>
+          </div>
+          <div class="dart-divider">+</div>
+          <div class="dart-box dart-bull">
+            <span class="dart-step">Dart 3 (Finish)</span>
+            <span class="dart-target">Inner Bullseye</span>
+            <span class="dart-pts">50 Points (Double)</span>
+            <span class="dart-leaves">GAME SHOT (0)</span>
+          </div>
+        </div>
+        <p>
+          No score above 170 can be checked out in three darts, because the maximum two darts can score is 120 (two Treble 20s) and the highest finishing double is 50 — 120 + 50 = 170. Read the full mathematical proof in our guide to <a href="/darts/why-is-170-the-highest-checkout/">why 170 is the highest checkout</a>.
+        </p>
+      </section>
+
+      <!-- Section 3: Famous 3-dart finishes -->
+      <section class="content-card">
+        <h2>Famous Three-Dart Finishes</h2>
+        <p>
+          Most finishes above 100 need three darts and almost all of them run through the Treble 20 bed. These are the finishes commentators call most often:
+        </p>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Score</th>
+                <th>Standard Route</th>
+                <th>Score</th>
+                <th>Standard Route</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>170</strong></td>
+                <td>T20 → T20 → Bullseye ("The Big Fish")</td>
+                <td><strong>144</strong></td>
+                <td>T20 → T20 → D12</td>
+              </tr>
+              <tr>
+                <td><strong>167</strong></td>
+                <td>T20 → T19 → Bullseye</td>
+                <td><strong>140</strong></td>
+                <td>T20 → T20 → D10</td>
+              </tr>
+              <tr>
+                <td><strong>164</strong></td>
+                <td>T20 → T18 → Bullseye</td>
+                <td><strong>136</strong></td>
+                <td>T20 → T20 → D8</td>
+              </tr>
+              <tr>
+                <td><strong>161</strong></td>
+                <td>T20 → T17 → Bullseye</td>
+                <td><strong>132</strong></td>
+                <td>Bull → Bull → D16</td>
+              </tr>
+              <tr>
+                <td><strong>160</strong></td>
+                <td>T20 → T20 → D20</td>
+                <td><strong>130</strong></td>
+                <td>T20 → T20 → D5</td>
+              </tr>
+              <tr>
+                <td><strong>158</strong></td>
+                <td>T20 → T20 → D19</td>
+                <td><strong>121</strong></td>
+                <td>T20 → T15 → D8</td>
+              </tr>
+              <tr>
+                <td><strong>156</strong></td>
+                <td>T20 → T20 → D18</td>
+                <td><strong>120</strong></td>
+                <td>T20 → S20 → D20 ("Shanghai")</td>
+              </tr>
+              <tr>
+                <td><strong>152</strong></td>
+                <td>T20 → T20 → D16</td>
+                <td><strong>116</strong></td>
+                <td>T20 → S16 → D20</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          For the complete list of standard finishes from 170 down to 41, consult our <a href="/darts/checkout-chart/">501 darts checkout chart</a>.
+        </p>
+      </section>
+
+      <AdSlot position="in-article" />
+
+      <!-- Section 4: Two-dart finishes -->
+      <section class="content-card">
+        <h2>Two-Dart Finishes Explained</h2>
+        <p>
+          A <strong>two-dart finish</strong> is any checkout completed with two darts in hand. The highest is <strong>110</strong> (Treble 20, then Bullseye). Two-dart finishes matter because they are the first thing a player looks for when they step to the oche with darts remaining: if the score is on this list, the leg can be won on this visit.
+        </p>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Score</th>
+                <th>Standard 2-Dart Route</th>
+                <th>Score</th>
+                <th>Standard 2-Dart Route</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>110</strong></td>
+                <td>T20 → Bullseye (highest 2-dart out)</td>
+                <td><strong>76</strong></td>
+                <td>T20 → D8</td>
+              </tr>
+              <tr>
+                <td><strong>107</strong></td>
+                <td>T19 → Bullseye</td>
+                <td><strong>70</strong></td>
+                <td>T18 → D8 (or T10 → D20)</td>
+              </tr>
+              <tr>
+                <td><strong>104</strong></td>
+                <td>T18 → Bullseye</td>
+                <td><strong>64</strong></td>
+                <td>T16 → D8</td>
+              </tr>
+              <tr>
+                <td><strong>101</strong></td>
+                <td>T17 → Bullseye</td>
+                <td><strong>60</strong></td>
+                <td>S20 → D20</td>
+              </tr>
+              <tr>
+                <td><strong>100</strong></td>
+                <td>T20 → D20 ("Tops")</td>
+                <td><strong>50</strong></td>
+                <td>Bullseye (or S10 → D20)</td>
+              </tr>
+              <tr>
+                <td><strong>96</strong></td>
+                <td>T20 → D18</td>
+                <td><strong>40</strong></td>
+                <td>Double 20 ("Tops")</td>
+              </tr>
+              <tr>
+                <td><strong>92</strong></td>
+                <td>T20 → D16</td>
+                <td><strong>32</strong></td>
+                <td>Double 16</td>
+              </tr>
+              <tr>
+                <td><strong>88</strong></td>
+                <td>T20 → D14</td>
+                <td><strong>24</strong></td>
+                <td>Double 12</td>
+              </tr>
+              <tr>
+                <td><strong>84</strong></td>
+                <td>T20 → D12</td>
+                <td><strong>16</strong></td>
+                <td>Double 8</td>
+              </tr>
+              <tr>
+                <td><strong>80</strong></td>
+                <td>T20 → D10</td>
+                <td><strong>8</strong></td>
+                <td>Double 4</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="footnote-text">
+          <em>Note:</em> not every score between 41 and 110 is a two-dart finish. Scores such as 99, 102, 103, 105, 106, 108 and 109 cannot be taken out in two darts, because no single treble leaves a valid double — they need a three-dart combination. Test any score instantly with our <a href="/tools/checkout-calculator/">interactive checkout calculator</a>.
+        </p>
+      </section>
+
+      <!-- Section 5: Checkout routes -->
+      <section class="content-card">
+        <h2>Checkout Routes: How Professionals Plan a Finish</h2>
+        <p>
+          A <strong>checkout route</strong> is the planned sequence of targets a player uses to reach their preferred finishing double. Professionals do not simply aim at the biggest treble — they pick a route that leaves a comfortable double even if a setup dart misses its treble.
+        </p>
+        <div class="strategy-cards">
+          <div class="strategy-card">
+            <h3>1. Leave a Favourite Double</h3>
+            <p>
+              Most professionals steer towards <strong>Double 20 ("Tops")</strong> or <strong>Double 16</strong>. Missing inside on Tops leaves Single 20 and a second attempt at Double 10; missing inside on Double 16 leaves Single 16, which splits cleanly down through Double 8, Double 4, Double 2 and Double 1.
+            </p>
+          </div>
+          <div class="strategy-card">
+            <h3>2. Keep a Backup Target</h3>
+            <p>
+              A good route survives a miss. On 96, Treble 20 then Double 18 is standard — but if the first dart lands in Single 20, the player is on 76 and can still finish with Treble 20 then Double 8. Routes with no backup are only taken when a player is under extreme pressure.
+            </p>
+          </div>
+          <div class="strategy-card">
+            <h3>3. Split When Needed</h3>
+            <p>
+              When a single dart cannot leave a double, players "split" — deliberately scoring to leave an even number. From 50, a player may hit Single 10 to leave Double 20 rather than risk the Bullseye, because a missed Bullseye into the 25 ring leaves 25, which cannot be finished in one dart.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: Bogey numbers -->
+      <section class="content-card">
+        <h2>Bogey Numbers: The Scores That Cannot Be Finished</h2>
+        <p>
+          Between 159 and 169 sit seven scores that look finishable but are <strong>mathematically impossible to check out in three darts</strong>. These are the <strong>bogey numbers</strong>:
+        </p>
+        <div class="bogey-grid">
+          <div class="bogey-pill">159</div>
+          <div class="bogey-pill">162</div>
+          <div class="bogey-pill">163</div>
+          <div class="bogey-pill">165</div>
+          <div class="bogey-pill">166</div>
+          <div class="bogey-pill">168</div>
+          <div class="bogey-pill">169</div>
+        </div>
+        <p>
+          For example, 169 minus two Treble 20s (120) leaves 49 — an odd number that cannot be an outer double or the Bullseye. A player stranded on a bogey number cannot win the leg on that visit and must switch to setup play. Read the full mathematical proof in our guide to <a href="/darts/bogey-numbers-in-darts/">bogey numbers in darts</a>.
+        </p>
+      </section>
+
+      <!-- Section 7: Setup play & bust -->
+      <section class="content-card">
+        <h2>Setup Play: When You Cannot Finish</h2>
+        <p>
+          When a player is on 171 or above, or on a bogey number, finishing is impossible — so the visit becomes <strong>setup play</strong>. The goal is simple: score heavily and leave a clean one-dart or two-dart double for the next visit, ideally <strong>32 (Double 16)</strong> or <strong>40 (Double 20)</strong>. Smart players also check their arithmetic downstream, avoiding landing on a bogey number if their opponent is sitting on a finish.
+        </p>
+        <p>
+          One mistake ends the visit immediately: the <strong>bust rule</strong>. Scoring more than the remaining total, leaving exactly 1, or reaching zero without a double voids the visit and resets the score to its starting total. For the full rule and edge cases, read our guide to <a href="/darts/bust-rule-in-darts/">what is a bust in darts</a>.
+        </p>
+        <div class="callout callout-info">
+          <h4>Practice Your Finishes</h4>
+          <p>
+            Enter any score from 2 to 170 in our <a href="/tools/checkout-calculator/">interactive checkout calculator</a> for instant dart-by-dart routes, bogey warnings and professional alternatives — or study every standard combination in the <a href="/darts/checkout-chart/">501 checkout chart</a>.
+          </p>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="content-card faq-section">
+        <h2>Frequently Asked Questions</h2>
+        {faqSchema.mainEntity.map((item) => (
+          <div class="faq-item">
+            <h3>{item.name}</h3>
+            <p>{item.acceptedAnswer.text}</p>
+          </div>
+        ))}
+      </section>
+
+      <!-- Navigation & Related Guides -->
+      <section class="content-card">
+        <h2>Related Checkout &amp; Rules Resources</h2>
+        <div class="links-grid">
+          <a href="/darts/checkout-chart/" class="link-card">
+            <strong>Complete 501 Checkout Chart</strong>
+            <span>Standard finishes from 170 down to 41.</span>
+          </a>
+          <a href="/tools/checkout-calculator/" class="link-card">
+            <strong>Interactive Checkout Calculator</strong>
+            <span>Test any score 2–170 for instant legal checkout combinations or bogey warnings.</span>
+          </a>
+          <a href="/darts/why-is-170-the-highest-checkout/" class="link-card">
+            <strong>Why 170 Is the Highest Checkout</strong>
+            <span>Mathematical proof of "The Big Fish" &amp; why 171+ cannot be finished.</span>
+          </a>
+          <a href="/darts/bogey-numbers-in-darts/" class="link-card">
+            <strong>Bogey Numbers in Darts</strong>
+            <span>The 7 impossible checkouts below 170 explained mathematically.</span>
+          </a>
+          <a href="/darts/bust-rule-in-darts/" class="link-card">
+            <strong>The Bust Rule in Darts</strong>
+            <span>What happens when you exceed a score, leave 1, or miss a finishing double.</span>
+          </a>
+          <a href="/darts/what-is-a-9-dart-finish/" class="link-card">
+            <strong>What Is a 9-Dart Finish?</strong>
+            <span>The ultimate perfection: 501 in nine darts explained.</span>
+          </a>
+          <a href="/darts/rules/" class="link-card">
+            <strong>Official Darts Rules</strong>
+            <span>DRA tournament regulations, board measurements &amp; double-out rules.</span>
+          </a>
+          <a href="/darts/glossary/" class="link-card">
+            <strong>Darts Glossary (A–Z)</strong>
+            <span>Every checkout term and piece of darts slang explained.</span>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-header {
+    background: linear-gradient(135deg, #0c1a2c 0%, #1e293b 100%);
+    color: #fff;
+    padding: 3rem 0;
+    margin-bottom: 2rem;
+    border-bottom: 3px solid var(--color-brand-accent, #c99700);
+  }
+  .badge-row {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+  }
+  .badge {
+    background: rgba(255, 255, 255, 0.15);
+    color: #f8fafc;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .badge-accent {
+    background: var(--color-brand-accent, #c99700);
+    color: #0c1a2c;
+  }
+  .page-header h1 {
+    color: #ffffff;
+    font-size: 2.25rem;
+    font-weight: 800;
+    margin: 0 0 1rem;
+    line-height: 1.2;
+  }
+  .lead-text {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    color: #cbd5e1;
+    max-width: 800px;
+    margin: 0;
+  }
+  .content-layout {
+    margin-bottom: 4rem;
+  }
+  .main-column {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .content-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+  .content-card h2 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-top: 0;
+    margin-bottom: 1.25rem;
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 0.75rem;
+  }
+  .content-card h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 1.5rem 0 0.75rem;
+  }
+  .content-card p {
+    color: #334155;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+  }
+  .content-card a {
+    color: #0284c7;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .content-card a:hover {
+    color: #0369a1;
+  }
+  .summary-box {
+    background: #f8fafc;
+    border-left: 4px solid var(--color-brand-primary, #0c1a2c);
+  }
+  .fish-diagram {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin: 1.5rem 0;
+    align-items: stretch;
+  }
+  @media (min-width: 768px) {
+    .fish-diagram {
+      flex-direction: row;
+      align-items: center;
+    }
+  }
+  .dart-box {
+    flex: 1;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1.25rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+  .dart-bull {
+    background: #f0fdf4;
+    border-color: #86efac;
+  }
+  .dart-step {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #64748b;
+  }
+  .dart-target {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #0f172a;
+  }
+  .dart-pts {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #0284c7;
+  }
+  .dart-leaves {
+    font-size: 0.8rem;
+    color: #64748b;
+    font-weight: 600;
+  }
+  .dart-divider {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #94a3b8;
+    text-align: center;
+  }
+  .callout {
+    padding: 1.25rem;
+    border-radius: 6px;
+    margin: 1.5rem 0;
+  }
+  .callout h4 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-size: 1.05rem;
+    font-weight: 700;
+  }
+  .callout-info {
+    background: #f0fdf4;
+    border-left: 4px solid #16a34a;
+    color: #166534;
+  }
+  .callout-info p {
+    color: #166534;
+    margin: 0;
+  }
+  .table-responsive {
+    overflow-x: auto;
+    margin: 1.5rem 0;
+  }
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+  }
+  .data-table th, .data-table td {
+    padding: 0.85rem 1rem;
+    border: 1px solid #e2e8f0;
+    text-align: left;
+  }
+  .data-table th {
+    background: #0f172a;
+    color: #fff;
+    font-weight: 700;
+  }
+  .data-table tr:nth-child(even) {
+    background: #f8fafc;
+  }
+  .bogey-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 1rem 0;
+  }
+  .bogey-pill {
+    background: #fee2e2;
+    color: #b91c1c;
+    border: 1px solid #fca5a5;
+    font-weight: 800;
+    font-size: 1.1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+  }
+  .footnote-text {
+    font-size: 0.88rem;
+    color: #64748b;
+    font-style: italic;
+  }
+  .strategy-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    margin: 1.5rem 0;
+  }
+  @media (min-width: 768px) {
+    .strategy-cards {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  .strategy-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 1.25rem;
+    border-top: 3px solid var(--color-brand-accent, #c99700);
+  }
+  .strategy-card h3 {
+    margin-top: 0;
+    font-size: 1.1rem;
+  }
+  .strategy-card p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+  .faq-item {
+    border-bottom: 1px solid #e2e8f0;
+    padding: 1.25rem 0;
+  }
+  .faq-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+  .faq-item h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.15rem;
+  }
+  .faq-item p {
+    margin: 0;
+    color: #475569;
+  }
+  .links-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  @media (min-width: 600px) {
+    .links-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  .link-card {
+    display: block;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 1rem;
+    text-decoration: none;
+    transition: all 0.2s ease;
+  }
+  .link-card:hover {
+    border-color: var(--color-brand-primary, #0c1a2c);
+    transform: translateY(-2px);
+  }
+  .link-card strong {
+    display: block;
+    color: #0f172a;
+    font-size: 0.95rem;
+    margin-bottom: 0.25rem;
+  }
+  .link-card span {
+    display: block;
+    color: #64748b;
+    font-size: 0.85rem;
+    line-height: 1.4;
+  }
+</style>

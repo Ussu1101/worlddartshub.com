@@ -1,0 +1,456 @@
+---
+// src/pages/tournament/world-championship-records.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import VerificationBadge from '../../components/VerificationBadge.astro';
+import AdSlot from '../../components/AdSlot.astro';
+
+const pageTitle = "World Darts Championship Records: Titles, Averages, 180s & Nine-Darters";
+const pageDescription = "Every World Darts Championship record in one place: most titles, youngest and oldest winners, highest averages, most 180s in a match and a tournament, most nine-darters and most appearances.";
+const siteUrl = "https://worlddartshub.com";
+const canonicalUrl = `${siteUrl}/tournament/world-championship-records/`;
+
+const breadcrumbItems = [
+  { name: 'Home', url: '/' },
+  { name: 'Tournaments', url: '/tournament/pdc-majors-explained/' },
+  { name: 'World Championship Records', url: '/tournament/world-championship-records/' }
+];
+
+const faqItems = [
+  {
+    q: "Who has won the most World Darts Championship titles?",
+    a: "Phil Taylor holds the all-time record with 16 world titles: 2 BDO titles (1990, 1992) and 14 PDC titles between 1995 and 2013. No other player has won more than five."
+  },
+  {
+    q: "Who is the youngest World Darts Championship winner?",
+    a: "Luke Littler is the youngest world champion in darts history. He won the 2025 PDC World Darts Championship on 3 January 2025, aged 17 years and 347 days, beating Michael van Gerwen 7–3 in the final."
+  },
+  {
+    q: "Who is the oldest World Darts Championship winner?",
+    a: "Phil Taylor is the oldest PDC world champion, winning his 14th and final PDC title in 2013 at 52 years and 5 months old. The oldest BDO world champion figure is NOT AVAILABLE — it could not be verified from two independent sources."
+  },
+  {
+    q: "What is the highest average ever recorded at the World Darts Championship?",
+    a: "Michael van Gerwen averaged 114.05 in his 6–2 semi-final win over Raymond van Barneveld at the 2017 World Championship — the highest single-match average in the tournament's history. Van Barneveld averaged 109.34 in defeat, the highest losing average ever recorded at the event."
+  },
+  {
+    q: "How many nine-darters have there been at the World Darts Championship?",
+    a: "There have been 16 nine-darters in PDC World Championship history, all at Alexandra Palace, hit by 14 different players. Raymond van Barneveld and Adrian Lewis are the only players to have hit two each. Paul Lim hit the only BDO World Championship nine-darter, at Lakeside in 1990."
+  },
+  {
+    q: "Who has made the most World Championship appearances?",
+    a: "Phil Taylor made 25 PDC World Championship appearances, from the inaugural 1994 event to his farewell final in 2018. He also reached a record 19 finals and won a record 110 matches at the event."
+  }
+];
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": `${canonicalUrl}#article`,
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": `${siteUrl}/#website`,
+        "name": "World Darts Hub",
+        "url": siteUrl
+      },
+      "headline": pageTitle,
+      "description": pageDescription,
+      "url": canonicalUrl,
+      "inLanguage": "en-GB",
+      "datePublished": "2026-12-02T00:00:00+00:00",
+      "dateModified": "2026-12-02T00:00:00+00:00",
+      "mainEntityOfPage": canonicalUrl,
+      "publisher": {
+        "@type": "Organization",
+        "name": "World Darts Hub",
+        "url": siteUrl
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${canonicalUrl}#breadcrumb`,
+      "itemListElement": breadcrumbItems.map((item, index) => ({
+        "@type": "ListItem",
+        "position": index + 1,
+        "name": item.name,
+        "item": item.url ? `${siteUrl}${item.url}` : canonicalUrl
+      }))
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${canonicalUrl}#faq`,
+      "mainEntity": faqItems.map(item => ({
+        "@type": "Question",
+        "name": item.q,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": item.a
+        }
+      }))
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDescription}
+  schema={articleSchema}
+  canonicalUrl={canonicalUrl}
+>
+  <Breadcrumbs items={breadcrumbItems} />
+
+  <header class="page-header">
+    <div class="container">
+      <div class="badge-row">
+        <span class="badge badge-accent">RECORDS HUB</span>
+        <span class="badge">PDC WORLD CHAMPIONSHIP</span>
+        <span class="badge badge-outline">1994–PRESENT</span>
+      </div>
+      <h1>World Darts Championship Records: Titles, Averages, 180s &amp; Nine-Darters</h1>
+      <p class="lead-text">
+        Every major World Darts Championship record in one place — most titles, youngest and oldest winners, highest averages, most 180s, most nine-darters and most appearances. Each record below is verified against at least two independent sources; where a figure could not be verified, we say so rather than guess. For the full story behind each record, follow the links to our dedicated history pages.
+      </p>
+    </div>
+  </header>
+
+  <div class="container content-layout">
+    <main class="main-column">
+      <VerificationBadge verifiedDate="2 December 2026" topic="PDC World Darts Championship Records & Statistics" />
+
+      <!-- Section 1: Records at a glance -->
+      <section class="content-card">
+        <h2>Records at a Glance</h2>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Record</th>
+                <th>Holder</th>
+                <th>Figure</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Most world titles (all organisations)</strong></td>
+                <td>Phil Taylor</td>
+                <td><strong>16</strong> (14 PDC, 2 BDO)</td>
+              </tr>
+              <tr>
+                <td><strong>Most PDC world titles</strong></td>
+                <td>Phil Taylor</td>
+                <td><strong>14</strong> (1995–2013)</td>
+              </tr>
+              <tr>
+                <td><strong>Youngest world champion</strong></td>
+                <td>Luke Littler</td>
+                <td><strong>17 years, 347 days</strong> (2025)</td>
+              </tr>
+              <tr>
+                <td><strong>Oldest PDC world champion</strong></td>
+                <td>Phil Taylor</td>
+                <td><strong>52 years, 5 months</strong> (2013)</td>
+              </tr>
+              <tr>
+                <td><strong>Highest match average</strong></td>
+                <td>Michael van Gerwen</td>
+                <td><strong>114.05</strong> (2017 semi-final)</td>
+              </tr>
+              <tr>
+                <td><strong>Most 180s in a single match (one player)</strong></td>
+                <td>Peter Wright &amp; Michael Smith</td>
+                <td><strong>24</strong> (2022)</td>
+              </tr>
+              <tr>
+                <td><strong>Most 180s combined in a single match</strong></td>
+                <td>Van Gerwen &amp; Anderson</td>
+                <td><strong>42</strong> (2017 final)</td>
+              </tr>
+              <tr>
+                <td><strong>Most 180s in a single tournament (one player)</strong></td>
+                <td>Michael Smith</td>
+                <td><strong>83</strong> (2022)</td>
+              </tr>
+              <tr>
+                <td><strong>Most 180s in a single tournament (all players)</strong></td>
+                <td>—</td>
+                <td><strong>914</strong> (2024)</td>
+              </tr>
+              <tr>
+                <td><strong>Most nine-darters at the Worlds</strong></td>
+                <td>Raymond van Barneveld &amp; Adrian Lewis</td>
+                <td><strong>2 each</strong> (of 16 total)</td>
+              </tr>
+              <tr>
+                <td><strong>Most appearances (PDC)</strong></td>
+                <td>Phil Taylor</td>
+                <td><strong>25</strong> (1994–2018)</td>
+              </tr>
+              <tr>
+                <td><strong>Most finals (PDC)</strong></td>
+                <td>Phil Taylor</td>
+                <td><strong>19</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Most match wins (PDC)</strong></td>
+                <td>Phil Taylor</td>
+                <td><strong>110</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Records are stated for the PDC World Championship (1994–present) unless marked otherwise. Full year-by-year champions are on our <a href="/history/roll-of-honour/">World Darts Championship Roll of Honour</a>.
+        </p>
+      </section>
+
+      <!-- Section 2: Most titles -->
+      <section class="content-card">
+        <h2>Most Titles: Phil Taylor's 16</h2>
+        <p>
+          <strong>Phil Taylor</strong> holds the all-time record with <strong>16 world titles</strong>: 2 BDO titles (1990, 1992) and 14 PDC titles between 1995 and 2013, including eight in a row from 1995 to 2002. The Guinness World Records entry confirms the 16-title total, and the PDC championship's own records list Taylor with 14 PDC titles from 25 appearances.
+        </p>
+        <p>
+          Next on the all-time list are <strong>Eric Bristow</strong> and <strong>Raymond van Barneveld</strong> with five each, followed by Michael van Gerwen, John Lowe, Martin Adams, Glen Durrant and John Part with three each. The full leaderboard is on our <a href="/history/most-world-titles/">Most World Titles</a> page.
+        </p>
+      </section>
+
+      <!-- Section 3: Youngest and oldest winners -->
+      <section class="content-card">
+        <h2>Youngest and Oldest Winners</h2>
+        <p>
+          <strong>Youngest:</strong> <a href="/history/youngest-world-champions/">Luke Littler</a> won the 2025 PDC World Championship on 3 January 2025, aged <strong>17 years and 347 days</strong>, beating Michael van Gerwen 7–3 in the final. He broke the previous PDC youth record by almost seven years and then retained the title in 2026, aged 18.
+        </p>
+        <p>
+          <strong>Oldest (PDC):</strong> <strong>Phil Taylor</strong> won his 14th and final PDC title in 2013 at <strong>52 years and 5 months</strong> old, beating Michael van Gerwen 7–4 in the final to lift the first Sid Waddell Trophy.
+        </p>
+        <p>
+          <strong>Oldest (BDO): NOT AVAILABLE.</strong> No reliable figure for the oldest BDO world champion could be verified from two independent sources, so it is not published here.
+        </p>
+      </section>
+
+      <!-- Section 4: Highest averages -->
+      <section class="content-card">
+        <h2>Highest Averages: 114.05 and the 2017 Semi-Final</h2>
+        <p>
+          The highest single-match average in World Championship history is <strong>114.05</strong>, set by <strong>Michael van Gerwen</strong> in his 6–2 semi-final win over Raymond van Barneveld on 1 January 2017. Guinness World Records confirms the figure, and it broke Phil Taylor's 15-year-old record of 111.21 from 2002. The same match also produced the highest losing average ever at the event: Van Barneveld averaged <strong>109.34</strong> in defeat.
+        </p>
+        <p>
+          <strong>Highest tournament average: NOT AVAILABLE.</strong> Published sources disagree on the exact figure for Van Gerwen's 2017 title run — figures from 106.32 to 106.99 are quoted depending on the calculation method — so no single tournament-average record is published here. See the detailed averages dossier on our <a href="/players/world-championship-records/">World Championship Records</a> page.
+        </p>
+      </section>
+
+      <!-- Section 5: 180s -->
+      <section class="content-card">
+        <h2>Most 180s: Match, Tournament and All-Time Totals</h2>
+        <p>
+          <strong>Single match (one player): 24.</strong> Peter Wright hit 24 maximums in his 6–4 semi-final win over Gary Anderson at the 2022 World Championship, breaking Anderson's previous record from the 2017 final. Michael Smith matched the 24 the following day in the final against Wright.
+        </p>
+        <p>
+          <strong>Single match (combined): 42.</strong> Van Gerwen and Anderson hit 42 maximums between them in the 2017 final (Anderson 22, Van Gerwen 20) — the most 180s ever in a single darts match, confirmed by Guinness World Records.
+        </p>
+        <p>
+          <strong>Single tournament (one player): 83.</strong> Michael Smith hit 83 maximums on his run to the 2022 final, smashing Gary Anderson's previous record of 71.
+        </p>
+        <p>
+          <strong>Single tournament (all players): 914.</strong> The 2024 World Championship produced 914 maximums, the highest tournament total on record. The previous mark was 901, set at the 2023 championship.
+        </p>
+        <p>
+          Full maximum tables are on our <a href="/players/180-records/">180 Maximum Records</a> page.
+        </p>
+      </section>
+
+      <!-- Section 6: Nine-darters -->
+      <section class="content-card">
+        <h2>Most Nine-Darters at the Worlds: 16 Perfect Legs</h2>
+        <p>
+          There have been <strong>16 nine-darters</strong> in PDC World Championship history, all at Alexandra Palace, hit by 14 different players. <strong>Raymond van Barneveld</strong> (2009, 2010) and <strong>Adrian Lewis</strong> (2011, 2015) are the only players to have hit two each. Van Barneveld struck the first, against Jelle Klaasen in the 2009 quarter-final, ending a 15-year wait since the PDC championship began.
+        </p>
+        <p>
+          Only two nine-darters have ever been hit in a World Championship final: Adrian Lewis against Gary Anderson in 2011, and Michael Smith against Michael van Gerwen in 2023 — the leg widely called the greatest in darts history. The most nine-darters in a single championship is three, at the 2022 event (William Borland, Darius Labanauskas and Gerwyn Price).
+        </p>
+        <p>
+          Before the PDC era, <strong>Paul Lim</strong> hit the only BDO World Championship nine-darter, against Jack McKenna at Lakeside on 9 January 1990, earning a £52,000 bonus — more than that year's champion's prize. The complete history is on our <a href="/history/nine-darters/">Nine-Darters at the World Championship</a> page, with the full log at <a href="/players/9-darters/">All 16 Ally Pally Nine-Darters</a>.
+        </p>
+      </section>
+
+      <!-- Section 7: Appearances -->
+      <section class="content-card">
+        <h2>Most Appearances: Taylor's 25</h2>
+        <p>
+          <strong>Phil Taylor</strong> made <strong>25 PDC World Championship appearances</strong>, from the inaugural 1994 event — where he lost the final to Dennis Priestley — to his farewell final in 2018, where he lost 7–2 to Rob Cross. Across those 25 appearances he reached a record <strong>19 finals</strong> and won a record <strong>110 matches</strong>.
+        </p>
+        <p>
+          Taylor also holds the longest unbeaten run at the event: <strong>44 consecutive match wins</strong> from 1995 to 2003. The record for most consecutive appearances could not be verified to a current figure from two independent sources, so it is not published here.
+        </p>
+      </section>
+
+      <!-- Section 8: Explore more -->
+      <section class="content-card">
+        <h2>Explore the Records in Depth</h2>
+        <ul>
+          <li><a href="/history/most-world-titles/">Most World Titles</a> — the full multi-title leaderboard, PDC and BDO.</li>
+          <li><a href="/history/youngest-world-champions/">Youngest World Champions</a> — the seven youngest champions ranked by exact age.</li>
+          <li><a href="/history/nine-darters/">Nine-Darters at the World Championship</a> — from Paul Lim in 1990 to the Ally Pally era.</li>
+          <li><a href="/history/roll-of-honour/">World Championship Roll of Honour</a> — every champion, every year, PDC and BDO.</li>
+          <li><a href="/players/world-championship-records/">World Championship Records</a> — the detailed averages and set-play dossier.</li>
+          <li><a href="/players/180-records/">180 Maximum Records</a> — match and tournament maximum tables.</li>
+          <li><a href="/history/world-championship-finals/">World Championship Finals Archive</a> — final scores, averages and stories.</li>
+        </ul>
+      </section>
+
+      <AdSlot slotType="leaderboard" id="wc-records-hub-bottom-ad" />
+
+      <!-- Section 9: FAQs -->
+      <section class="content-card faq-section">
+        <h2>Frequently Asked Questions: World Championship Records</h2>
+        {faqItems.map(item => (
+          <div class="faq-item">
+            <h3>{item.q}</h3>
+            <p>{item.a}</p>
+          </div>
+        ))}
+      </section>
+    </main>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-header {
+    background: linear-gradient(135deg, #0c1a2c 0%, #1e293b 100%);
+    color: #fff;
+    padding: 3rem 0;
+    margin-bottom: 2rem;
+    border-bottom: 3px solid var(--color-brand-accent, #c99700);
+  }
+  .badge-row {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+  }
+  .badge {
+    background: rgba(255, 255, 255, 0.15);
+    color: #f8fafc;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .badge-accent {
+    background: var(--color-brand-accent, #c99700);
+    color: #0c1a2c;
+  }
+  .badge-outline {
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    background: transparent;
+  }
+  .page-header h1 {
+    font-size: 2.25rem;
+    font-weight: 800;
+    margin: 0 0 1rem;
+    line-height: 1.2;
+    color: #fff;
+  }
+  .lead-text {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    color: #cbd5e1;
+    max-width: 820px;
+    margin: 0;
+  }
+  .content-layout {
+    margin-bottom: 4rem;
+  }
+  .main-column {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .content-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+  .content-card h2 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-top: 0;
+    margin-bottom: 1.25rem;
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 0.75rem;
+  }
+  .content-card h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 1.5rem 0 0.75rem;
+  }
+  .content-card p {
+    color: #334155;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+  }
+  .content-card ol, .content-card ul {
+    color: #334155;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+    padding-left: 1.25rem;
+  }
+  .content-card li {
+    margin-bottom: 0.5rem;
+  }
+  .content-card a {
+    color: #0284c7;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .content-card a:hover {
+    color: #0369a1;
+  }
+  .table-responsive {
+    overflow-x: auto;
+    margin: 1.5rem 0;
+  }
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    text-align: left;
+  }
+  .data-table th, .data-table td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  .data-table th {
+    background: #f8fafc;
+    color: #0f172a;
+    font-weight: 700;
+  }
+  .faq-section .faq-item {
+    border-bottom: 1px solid #e2e8f0;
+    padding: 1.25rem 0;
+  }
+  .faq-section .faq-item:last-child {
+    border-bottom: none;
+  }
+  .faq-section h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.15rem;
+    color: #0f172a;
+  }
+  .faq-section p {
+    margin: 0;
+    color: #475569;
+  }
+</style>

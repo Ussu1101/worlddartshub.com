@@ -4,7 +4,6 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import VerificationBadge from '../../components/VerificationBadge.astro';
-import dartsRules from '../../data/darts-rules.json';
 
 const pageTitle = "How Darts Averages Work: 3-Dart & First-9 Formula Explained";
 const pageDescription = "How 3-dart averages are calculated in professional darts: formula, First-9 benchmarks, 100+ elite averages, and why higher averages don't always win.";
@@ -55,7 +54,7 @@ const averageSchema = {
 
   <div class="container content-layout">
     <main class="main-column">
-      <VerificationBadge verifiedDate={dartsRules.last_verified} topic="PDC Official Scoring & Statistical Metric Standards" />
+      <VerificationBadge verifiedDate="2 December 2026" topic="PDC Official Scoring & Statistical Metric Standards" />
 
       <!-- The Formula Card -->
       <section class="content-card formula-card">
@@ -226,6 +225,9 @@ const averageSchema = {
             </div>
           </div>
         </div>
+        <p>
+          Averages also have to be read against the standard of the tour being played. On the women's circuit in 2026, Eleanor Cairns averaged <strong>79.67</strong> in winning the PDC Women's Series Event 16 final 5–4 against Angela Kirkwood — her first Women's Series title — a strong winning average at that level of competition.
+        </p>
       </section>
 
       <!-- Knowledge Cluster Links -->

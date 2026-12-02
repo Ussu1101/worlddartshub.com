@@ -1,0 +1,344 @@
+---
+// src/pages/darts/how-to-play-darts.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import VerificationBadge from '../../components/VerificationBadge.astro';
+
+const pageTitle = "How to Play Darts: Beginner's Guide to 501 (Rules, Setup & Scoring)";
+const pageDescription = "Learn how to play darts from scratch: board setup, 501 rules, scoring, stance and grip basics, legs vs sets, and your first game — step by step.";
+const siteUrl = "https://worlddartshub.com";
+const canonicalUrl = `${siteUrl}/darts/how-to-play-darts/`;
+
+const breadcrumbItems = [
+  { name: 'Darts Knowledge', url: '/darts/rules/' },
+  { name: 'How to Play Darts' }
+];
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": pageTitle,
+  "description": pageDescription,
+  "url": canonicalUrl,
+  "author": { "@type": "Organization", "name": "World Darts Hub Editorial Team" },
+  "publisher": { "@type": "Organization", "name": "World Darts Hub", "url": siteUrl }
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the main game in darts called?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The main game in darts is 501. Each player starts on 501 points and counts down to exactly zero, finishing on a double. It is the format used in every PDC televised major, including the World Darts Championship." }
+    },
+    {
+      "@type": "Question",
+      "name": "How many darts do you throw per turn?",
+      "acceptedAnswer": { "@type": "Answer", "text": "You throw three darts per turn, called a visit. After all three darts are thrown, your total score for the visit is deducted from your remaining total, then your opponent throws." }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you have to finish on a double in darts?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes, in standard 501 you must finish on a double segment or the 50-point inner bullseye, which counts as a double 25. If you reach exactly zero without a double, or score more than you need, you bust and your score resets to what it was at the start of the turn." }
+    },
+    {
+      "@type": "Question",
+      "name": "What do beginners need to start playing darts?",
+      "acceptedAnswer": { "@type": "Answer", "text": "You need a standard bristle dartboard, a set of three steel-tip darts (22 to 24 grams is a common beginner range), and a marked throw line. Hang the board with the bullseye 5 feet 8 inches above the floor and stand 7 feet 9¼ inches back from the board face." }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a good darts average for a beginner?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A beginner averaging 40 to 50 over three darts is a solid starting point. Club players typically average 55 to 70, while elite professionals average 95 to 105. Track your own three-dart average over complete legs of 501 rather than comparing single visits." }
+    }
+  ]
+};
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonicalUrl={canonicalUrl}
+  schema={[articleSchema, faqSchema]}
+>
+  <Breadcrumbs items={breadcrumbItems} />
+
+  <header class="page-header">
+    <div class="container">
+      <div class="badge-row">
+        <span class="badge badge-accent">DARTS ESSENTIALS</span>
+        <span class="badge">BEGINNERS</span>
+      </div>
+      <h1>How to Play Darts: A Beginner's Guide to 501</h1>
+      <p class="lead-text">Darts looks simple from the sofa: three darts, one board, hit the big numbers. Underneath that simplicity sits a game of arithmetic, nerve and repetition — and it is one of the easiest sports in the world to start playing at home.</p>
+    </div>
+  </header>
+
+  <div class="container content-layout">
+    <main class="main-column">
+      <VerificationBadge verifiedDate="2 December 2026" topic="Darts Rules & Beginner Play" />
+
+      <section class="content-card">
+        <p>This guide takes you from zero to your first finished game of 501: what the game is, how to set up your board, how scoring works, how to stand and throw, and how legs and sets decide a match. Where a topic deserves a full deep dive, we link to our dedicated guide instead of repeating it here.</p>
+        <p><strong>The game in one sentence:</strong> each player starts on 501 points, throws three darts per turn to count down, and wins the leg by reaching exactly zero on a double.</p>
+      </section>
+
+      <section class="content-card">
+        <h2>What You Need to Start</h2>
+        <p>You do not need much equipment to begin, and you do not need expensive equipment either:</p>
+        <ul>
+          <li><strong>A standard bristle dartboard</strong> — the same 20-segment board used in professional play, with the number 20 at the top.</li>
+          <li><strong>A set of three steel-tip darts</strong> — a common starting range for beginners is <strong>22 to 24 grams</strong> with a straight barrel. Start in the middle of that range and adjust only after several sessions.</li>
+          <li><strong>A marked throw line (oche)</strong> — tape on the floor works at home; a raised bar is the tournament standard.</li>
+          <li><strong>A scoreboard</strong> — chalkboard, paper, or a scoring app. You will be doing subtraction every visit, so write the running total down.</li>
+        </ul>
+        <p>For the full mounting checklist, diagonal measurement check and the five most common home setup mistakes, see our <a href="/darts/board-height-and-distance/">Dartboard Height &amp; Distance Setup Guide</a>.</p>
+      </section>
+
+      <section class="content-card">
+        <h2>Board Setup in 30 Seconds</h2>
+        <p>Before your first throw, the board must sit at regulation height and distance. These are the universal DRA measurements used at every level of the game:</p>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Measurement</th>
+                <th>Imperial</th>
+                <th>Metric</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Bullseye height</strong> (floor to bullseye centre)</td>
+                <td>5ft 8in</td>
+                <td>1.73 m</td>
+              </tr>
+              <tr>
+                <td><strong>Oche distance</strong> (board face to throw line)</td>
+                <td>7ft 9&frac14;in</td>
+                <td>2.37 m</td>
+              </tr>
+              <tr>
+                <td><strong>Diagonal check</strong> (bullseye to oche)</td>
+                <td>9ft 7&frac12;in</td>
+                <td>2.93 m</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Measure the throwing distance from the <strong>face of the board</strong>, not from the wall — measuring from the wall puts your line nearly two inches too close. The diagonal check confirms height and distance in one measurement.</p>
+      </section>
+
+      <AdSlot position="in-article" />
+
+      <section class="content-card">
+        <h2>How a Game of 501 Works</h2>
+        <p>501 is the standard game of darts, played at every PDC televised major including the World Darts Championship. The full rulebook lives in our <a href="/darts/rules/">Official Darts Rules Guide</a> — here is the short version you need for your first game:</p>
+        <ol>
+          <li><strong>Decide who throws first.</strong> Each player throws one dart at the bullseye; closest to the centre starts the leg. This is called "diddling for the middle".</li>
+          <li><strong>Both players start on 501.</strong> You throw three darts per turn (a "visit"), add up what you scored, and subtract it from your remaining total.</li>
+          <li><strong>Score big early.</strong> The treble 20 is worth 60 points per dart, so three of them — a <a href="/darts/what-is-a-180-in-darts/">180</a> — is the maximum score in a single visit.</li>
+          <li><strong>Finish on a double.</strong> To win the leg you must reach exactly zero with your last dart landing in a double segment or the 50-point inner bullseye.</li>
+          <li><strong>Don't bust.</strong> Score more than you need, reach zero without a double, or leave yourself on 1, and your turn ends with your score reset to what it was when the turn started.</li>
+        </ol>
+        <p>Once your remaining total drops below 170, you are in checkout territory — the highest possible three-dart finish is 170 (treble 20, treble 20, bullseye). Our <a href="/darts/checkout-chart/">501 Checkout Chart</a> lists every standard finish from 170 down.</p>
+      </section>
+
+      <section class="content-card">
+        <h2>Scoring: What Each Part of the Board Is Worth</h2>
+        <p>The board is divided into 20 numbered segments. Each segment has single, double and treble areas:</p>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Area</th>
+                <th>Value</th>
+                <th>Can it finish a leg?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Single segment</strong></td>
+                <td>Face value (e.g. single 20 = 20)</td>
+                <td>No</td>
+              </tr>
+              <tr>
+                <td><strong>Treble ring</strong> (inner thin ring)</td>
+                <td>3&times; face value (treble 20 = 60)</td>
+                <td>No</td>
+              </tr>
+              <tr>
+                <td><strong>Double ring</strong> (outer thin ring)</td>
+                <td>2&times; face value (double 20 = 40)</td>
+                <td><strong>Yes</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Outer bull</strong> (green, 25)</td>
+                <td>25 points</td>
+                <td>No</td>
+              </tr>
+              <tr>
+                <td><strong>Inner bull</strong> (red, 50)</td>
+                <td>50 points — counts as double 25</td>
+                <td><strong>Yes</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>A dart only scores if its point stays in the board. A bounce-out, or a dart stuck in another dart's flight (a <a href="/darts/robin-hood-in-darts/">Robin Hood</a>), scores nothing.</p>
+      </section>
+
+      <section class="content-card">
+        <h2>Your First Throw: Stance, Grip &amp; Aim</h2>
+        <p>There is no single "correct" throw — professionals vary widely — but every repeatable throw shares the same four phases: stance, aim and draw-back, acceleration, and release with follow-through.</p>
+        <ul>
+          <li><strong>Stance:</strong> front foot behind the oche, dominant side towards the board, weight settled and body still. You may lean over the line, but your feet must stay grounded behind it until the dart is released.</li>
+          <li><strong>Grip:</strong> hold the barrel near its balance point with relaxed, moderate pressure — firm enough to control, loose enough that your hand stays free of tension. The standard three-finger grip (thumb underneath, index on top, middle finger guiding) suits most beginners.</li>
+          <li><strong>Aim:</strong> bring the dart up in line with your dominant eye and focus on the specific segment you want, not the board in general.</li>
+          <li><strong>Release:</strong> hinge the forearm forward smoothly, let the fingers open cleanly, and follow through towards the target. Throw each dart as its own throw — pause, re-aim, then deliver.</li>
+        </ul>
+        <p>For grip comparisons, stance options, elbow position and the five most common beginner mistakes, see our full <a href="/darts/how-to-throw-darts/">How to Throw Darts Guide</a>.</p>
+      </section>
+
+      <section class="content-card">
+        <h2>Legs, Sets &amp; Winning a Match</h2>
+        <p>A <strong>leg</strong> is one game of 501 — first to reach exactly zero on a double wins it. A <strong>set</strong> is a mini-match of legs: in the World Championship format, the first player to win 3 legs takes the set, and the first to a set number of sets wins the match.</p>
+        <p>Most casual and league games are simpler: first to a set number of legs (for example, best of 5 legs) wins. In set play, a player can win fewer legs overall and still win the match — winning sets 3–2, 3–2, 3–2 beats losing sets 0–3, 0–3, because sets, not legs, decide the match.</p>
+        <p>Our <a href="/darts/legs-vs-sets/">Legs vs Sets Guide</a> explains the World Championship format round by round, including the deciding-set tiebreak and the sudden-death 11th leg.</p>
+      </section>
+
+      <section class="content-card">
+        <h2>Your First Game: A Simple Plan</h2>
+        <ol>
+          <li><strong>Warm up for five minutes</strong> throwing at the bull and around the board on fat singles — never start cold on treble 20.</li>
+          <li><strong>Play best of 3 legs of 501</strong> against a friend, or against yourself with a target average in mind.</li>
+          <li><strong>Aim at treble 20</strong> while your score is above 170. Below 170, check the checkout chart before you throw so you know your route to a double.</li>
+          <li><strong>Write down your three-dart average</strong> after the game using our <a href="/tools/average-calculator/">Darts Average Calculator</a>. A beginner averaging 40–50 is a solid starting point; improvement comes from tracking the number over weeks, not from one good visit.</li>
+          <li><strong>Finish on a double, not a treble.</strong> New players lose more legs on missed doubles than on poor scoring — that is normal, and it is exactly what practice fixes.</li>
+        </ol>
+        <p>When you are ready to practise with structure rather than throwing aimlessly, our <a href="/darts/practice-routines/">Practice Routines Guide</a> gives you a 20-minute daily plan, and our <a href="/darts/practice-games/">Practice Games Guide</a> covers Cricket, Around the Clock, Shanghai and Killer for game nights.</p>
+      </section>
+
+      <section class="content-card">
+        <h2>501 or Cricket — Which Game First?</h2>
+        <p>501 is the tournament standard and the game you will see on television; it teaches counting, checkout maths and finishing under pressure. <a href="/darts/how-to-play-cricket/">Cricket</a> is the most popular casual and league game in North America: you close the numbers 20 down to 15 plus the bull, and it teaches grouping and board navigation without the frustration of missed doubles. Play both — they train different skills, and alternating between them keeps practice fresh.</p>
+      </section>
+
+      <section class="content-card faq-section">
+        <h2>Frequently Asked Questions</h2>
+          <div class="faq-item">
+            <h3>What is the main game in darts called?</h3>
+            <p>The main game in darts is <strong>501</strong>. Each player starts on 501 points and counts down to exactly zero, finishing on a double. It is the format used in every PDC televised major, including the World Darts Championship.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How many darts do you throw per turn?</h3>
+            <p>You throw <strong>three darts per turn</strong>, called a visit. After all three darts are thrown, your total score for the visit is deducted from your remaining total, then your opponent throws.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Do you have to finish on a double in darts?</h3>
+            <p>Yes, in standard 501 you must finish on a <strong>double segment or the 50-point inner bullseye</strong>, which counts as a double 25. If you reach exactly zero without a double, or score more than you need, you bust and your score resets to what it was at the start of the turn.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What do beginners need to start playing darts?</h3>
+            <p>You need a standard bristle dartboard, a set of three steel-tip darts (<strong>22 to 24 grams</strong> is a common beginner range), and a marked throw line. Hang the board with the bullseye <strong>5 feet 8 inches</strong> above the floor and stand <strong>7 feet 9&frac14; inches</strong> back from the board face.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What is a good darts average for a beginner?</h3>
+            <p>A beginner averaging <strong>40 to 50</strong> over three darts is a solid starting point. Club players typically average 55 to 70, while elite professionals average 95 to 105. Track your own three-dart average over complete legs of 501 rather than comparing single visits — our <a href="/tools/average-calculator/">Average Calculator</a> does the maths for you.</p>
+          </div>
+      </section>
+
+      <section class="content-card">
+        <h2>Related Guides</h2>
+        <div class="links-grid">
+          <a href="/darts/rules/" class="link-card">
+            <strong>Official Darts Rules</strong>
+            <span>Board setup, scoring and the full laws of 501.</span>
+          </a>
+          <a href="/darts/how-to-throw-darts/" class="link-card">
+            <strong>How to Throw Darts</strong>
+            <span>Grip, stance, aim and release technique.</span>
+          </a>
+          <a href="/darts/board-height-and-distance/" class="link-card">
+            <strong>Board Height &amp; Distance</strong>
+            <span>Get your setup exactly right first.</span>
+          </a>
+          <a href="/darts/legs-vs-sets/" class="link-card">
+            <strong>Legs vs Sets Explained</strong>
+            <span>How matches are structured and won.</span>
+          </a>
+          <a href="/darts/practice-routines/" class="link-card">
+            <strong>Darts Practice Routines</strong>
+            <span>Drills that turn technique into results.</span>
+          </a>
+          <a href="/darts/how-to-play-cricket/" class="link-card">
+            <strong>How to Play Cricket Darts</strong>
+            <span>The classic pub game, explained simply.</span>
+          </a>
+          <a href="/darts/practice-games/" class="link-card">
+            <strong>Practice Games</strong>
+            <span>Cricket, Shanghai, Killer and Around the Clock.</span>
+          </a>
+          <a href="/darts/average-explained/" class="link-card">
+            <strong>How Averages Work</strong>
+            <span>The 3-dart average formula and benchmarks.</span>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-header {
+    background: linear-gradient(135deg, #0c1a2c 0%, #1e293b 100%);
+    color: #fff;
+    padding: 3rem 0;
+    margin-bottom: 2rem;
+    border-bottom: 3px solid var(--color-brand-accent, #c99700);
+  }
+  .badge-row { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: wrap; }
+  .badge {
+    background: rgba(255, 255, 255, 0.15); color: #f8fafc; font-size: 0.75rem;
+    font-weight: 700; padding: 0.25rem 0.6rem; border-radius: 4px;
+    letter-spacing: 0.05em; text-transform: uppercase;
+  }
+  .badge-accent { background: var(--color-brand-accent, #c99700); color: #0c1a2c; }
+  .page-header h1 { font-size: 2.25rem; font-weight: 800; margin: 0 0 1rem; line-height: 1.2; color: #fff; }
+  .lead-text { font-size: 1.15rem; line-height: 1.6; color: #cbd5e1; max-width: 800px; margin: 0; }
+  .content-layout { margin-bottom: 4rem; }
+  .main-column { display: flex; flex-direction: column; gap: 2rem; }
+  .content-card {
+    background: #fff; border: 1px solid #e2e8f0; border-radius: 8px;
+    padding: 2rem; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+  .content-card h2 {
+    font-size: 1.6rem; font-weight: 700; color: #0f172a; margin-top: 0;
+    margin-bottom: 1.25rem; border-bottom: 2px solid #f1f5f9; padding-bottom: 0.75rem;
+  }
+  .content-card h3 { font-size: 1.25rem; font-weight: 700; color: #1e293b; margin: 1.5rem 0 0.75rem; }
+  .content-card p { color: #334155; line-height: 1.7; margin-bottom: 1rem; }
+  .content-card ul, .content-card ol { margin: 1rem 0 1.5rem 1.5rem; color: #334155; line-height: 1.7; }
+  .content-card li { margin-bottom: 0.4rem; }
+  .table-responsive { overflow-x: auto; margin: 1.5rem 0; }
+  .data-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  .data-table th, .data-table td { padding: 0.85rem 1rem; border: 1px solid #e2e8f0; text-align: left; }
+  .data-table th { background: #0f172a; color: #fff; font-weight: 700; }
+  .data-table tr:nth-child(even) { background: #f8fafc; }
+  .faq-item { border-bottom: 1px solid #e2e8f0; padding: 1.25rem 0; }
+  .faq-item:last-child { border-bottom: none; padding-bottom: 0; }
+  .faq-item h3 { margin: 0 0 0.5rem; font-size: 1.15rem; }
+  .faq-item p { margin: 0; color: #475569; }
+  .links-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; margin-top: 1rem; }
+  @media (min-width: 600px) { .links-grid { grid-template-columns: 1fr 1fr; } }
+  .link-card {
+    display: block; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px;
+    padding: 1rem; text-decoration: none; transition: all 0.2s ease;
+  }
+  .link-card:hover { border-color: var(--color-brand-primary, #0c1a2c); transform: translateY(-2px); }
+  .link-card strong { display: block; color: #0f172a; font-size: 0.95rem; margin-bottom: 0.25rem; }
+  .link-card span { display: block; color: #64748b; font-size: 0.85rem; line-height: 1.4; }
+</style>

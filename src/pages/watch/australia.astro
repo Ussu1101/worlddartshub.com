@@ -1,0 +1,662 @@
+---
+// src/pages/watch/australia.astro
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import VerificationBadge from '../../components/VerificationBadge.astro';
+
+const pageTitle = "Watch PDC Darts in Australia: TV & Streaming Guide";
+const pageDescription = "How to watch the 2026/27 World Darts Championship in Australia: Fox Sports on Foxtel, Kayo live streaming, AEDT session schedule and PDCTV access.";
+const siteUrl = "https://worlddartshub.com";
+const canonicalUrl = `${siteUrl}/watch/australia/`;
+
+const breadcrumbItems = [
+  { name: 'Home', url: '/' },
+  { name: 'Watch & Stream', url: '/watch/' },
+  { name: 'Australia', url: '/watch/australia/' }
+];
+
+const australiaFaqSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": `${canonicalUrl}#webpage`,
+      "url": canonicalUrl,
+      "name": pageTitle,
+      "description": pageDescription,
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": `${siteUrl}/#website`,
+        "name": "World Darts Hub",
+        "url": siteUrl
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${canonicalUrl}#breadcrumb`,
+      "itemListElement": breadcrumbItems.map((item, index) => ({
+        "@type": "ListItem",
+        "position": index + 1,
+        "name": item.name,
+        "item": item.url ? `${siteUrl}${item.url}` : canonicalUrl
+      }))
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${canonicalUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which TV channel broadcasts the PDC World Darts Championship in Australia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Australia, live television rights for the PDC World Darts Championship are held by Fox Sports, broadcast via Foxtel. Fox Sports has carried the PDC in Australia for more than 20 years, and its deal with the PDC runs to at least 2027."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I stream the World Darts Championship live in Australia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Australian fans can stream every session live and on demand via Kayo Sports, which carries Fox Sports' live coverage on phones, tablets, smart TVs, gaming consoles and web browsers. Foxtel subscribers can also stream via Foxtel Go."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I watch PDC darts in Australia on PDCTV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. PDCTV (video.pdc.tv), the PDC's official streaming service, is available to subscribers in Australia as an alternative to Fox Sports and Kayo, with live high-definition streams and access to the official PDC archive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What time do World Darts Championship matches start in Australia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Australia's eastern states observe Australian Eastern Daylight Time (AEDT, UTC+11) during December and January, which is 11 hours ahead of London (GMT). Alexandra Palace afternoon sessions start at 23:30 AEDT (12:30 London), while evening sessions begin at 06:00 AEDT the following morning (19:00 London)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When is the World Darts Championship final in Australia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The World Championship final is played on Sunday 3 January 2027 at 20:00 London time, which is 07:00 AEDT on Monday 4 January 2027 in Sydney, Melbourne, Canberra and Hobart."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a free live stream of the World Darts Championship in Australia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The World Darts Championship is not free-to-air in Australia. Access requires a Foxtel sports subscription, a Kayo Sports subscription, or a PDCTV subscription. Viewers should avoid unauthorized pirate streaming websites due to malware, phishing risks, and frequent connection drops."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout 
+  title={pageTitle} 
+  description={pageDescription}
+  schema={australiaFaqSchema}
+  canonicalUrl={canonicalUrl}
+>
+  <Breadcrumbs items={breadcrumbItems} />
+
+  <header class="country-hero">
+    <div class="container">
+      <div class="hero-badge-group">
+        <span class="badge badge-accent">TERRITORY VIEWING GUIDE</span>
+        <span class="badge">AUSTRALIA</span>
+      </div>
+      <h1>How to Watch PDC World Darts in Australia</h1>
+      <p class="country-lead">
+        Official broadcast partners: <strong>Fox Sports &amp; Kayo Sports</strong>. Catch every leg live from Alexandra Palace between 12 December 2026 and 4 January 2027 in Australian Eastern Daylight Time (AEDT).
+      </p>
+    </div>
+  </header>
+
+  <div class="container country-layout">
+    <main class="country-main-content">
+      <VerificationBadge 
+        verifiedDate="2 December 2026" 
+        topic="Australia Broadcast Rights (Fox Sports & Kayo Sports)" 
+      />
+
+      <!-- Quick Summary Card -->
+      <section class="summary-box">
+        <h2>At A Glance: Australia Viewing Details</h2>
+        <div class="details-grid">
+          <div class="detail-item">
+            <span class="detail-label">Official TV Rights Holder</span>
+            <span class="detail-value"><strong>Fox Sports (via Foxtel)</strong></span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Linear Television Channels</span>
+            <span class="detail-value">Fox Sports 505 / 506</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Official Live Streaming App</span>
+            <span class="detail-value">Kayo Sports &amp; Foxtel Go</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Alternative Stream</span>
+            <span class="detail-value">PDCTV (video.pdc.tv)</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Access Model</span>
+            <span class="detail-value">Paid Subscription (Foxtel Sports, Kayo, or PDCTV)</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Free Viewing Availability</span>
+            <span class="detail-value">❌ Paid Subscription Only (No Free-to-Air License)</span>
+          </div>
+        </div>
+
+        <div class="cta-action-area">
+          <a 
+            href="https://kayosports.com.au" 
+            target="_blank" 
+            rel="noopener noreferrer nofollow" 
+            class="btn btn-primary"
+          >
+            Go to Official Kayo Sports &rarr;
+          </a>
+          <span class="micro-note">Redirects to the official Kayo Sports streaming platform.</span>
+        </div>
+      </section>
+
+      <AdSlot slotType="leaderboard" id="australia-watch-top-ad" />
+
+      <!-- In-Depth Viewing Guide -->
+      <section class="editorial-guide-section">
+        <h2>Complete Viewing Guide for Australian Darts Supporters</h2>
+        <p>
+          Fox Sports has carried the PDC in Australia for more than 20 years, and its deal with the PDC was extended to cover all major events, the World Championship included, until at least 2027. For the 2026/27 PDC World Darts Championship at London's Alexandra Palace, Australian fans have comprehensive live access across television and digital streaming platforms.
+        </p>
+
+        <h3>1. Linear Television: Fox Sports on Foxtel</h3>
+        <p>
+          <strong>Fox Sports</strong> remains the televised home of professional darts in Australia, broadcasting every session of the World Championship live via Foxtel on Fox Sports 505 and 506. Foxtel subscribers with the sports package get every session on Fox Sports, with Foxtel Go for streaming on the move.
+        </p>
+
+        <h3>2. Online Live Streaming: Kayo Sports</h3>
+        <p>
+          <strong>Kayo Sports</strong> streams Fox Sports' live darts coverage, live and on demand, on phones, tablets, smart TVs, gaming consoles and through a web browser — making it the easiest way to watch the early-morning sessions on the go. Kayo has offered a free trial to new customers in the past, but offers change, so check what is available when signing up.
+        </p>
+
+        <h3>3. English Stage Commentary: PDCTV</h3>
+        <p>
+          Australian supporters who prefer the PDC's own international feed can subscribe to <strong>PDCTV</strong> at <a href="https://www.pdc.tv/videos" target="_blank" rel="noopener noreferrer">video.pdc.tv</a>. PDCTV offers live high-definition streams, multi-camera board options, and access to the official PDC archive.
+        </p>
+
+        <h3>Supported Streaming Devices in Australia</h3>
+        <p>You can stream Fox Sports coverage via Kayo or PDCTV across the following supported devices:</p>
+        <ul class="device-pill-list">
+          <li>📱 Kayo Android &amp; iOS Apps</li>
+          <li>🖥️ Web Browsers (Chrome, Firefox, Safari, Edge)</li>
+          <li>📺 Smart TVs (Samsung Tizen, LG webOS, Sony Android TV)</li>
+          <li>📡 Google Chromecast &amp; Apple TV (AirPlay)</li>
+          <li>🎮 PlayStation &amp; Xbox Consoles (via Kayo App)</li>
+          <li>📱 PDCTV International Mobile Apps</li>
+        </ul>
+      </section>
+
+      <!-- Session Start Times Table -->
+      <section class="editorial-guide-section">
+        <h2>Australian Match Start Times: Australian Eastern Daylight Time (AEDT)</h2>
+        <p>
+          Australia's eastern states (New South Wales, Victoria, Tasmania and the ACT) observe <strong>Australian Eastern Daylight Time (AEDT, UTC+11)</strong> during December and January, which is <strong>11 hours ahead of London time (GMT)</strong>. Because of the time difference, evening sessions in London are played in the early morning of the next day in Australia, and the tournament runs from Saturday 12 December 2026 to Monday 4 January 2027 on Australian dates.
+        </p>
+
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Tournament Session</th>
+                <th>London Time (GMT)</th>
+                <th>Australian Time (AEDT)</th>
+                <th>Viewing Context in Australia</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Afternoon Session</strong></td>
+                <td>12:30 GMT</td>
+                <td><strong>23:30 AEDT</strong></td>
+                <td>Late-night darts; ideal for evening viewing on the east coast</td>
+              </tr>
+              <tr>
+                <td><strong>Evening Session</strong></td>
+                <td>19:00 GMT</td>
+                <td><strong>06:00 AEDT (next day)</strong></td>
+                <td>Early-morning session; matches conclude around 10:00 AEDT</td>
+              </tr>
+              <tr>
+                <td><strong>Semi-Finals (2 Jan)</strong></td>
+                <td>19:30 GMT</td>
+                <td><strong>06:30 AEDT (Sun 3 Jan)</strong></td>
+                <td>Both semi-final clashes back-to-back on Sunday morning</td>
+              </tr>
+              <tr>
+                <td><strong>World Championship Final</strong></td>
+                <td>20:00 GMT (Sun 3 Jan)</td>
+                <td><strong>07:00 AEDT (Mon 4 Jan)</strong></td>
+                <td>Monday-morning marquee broadcast to crown the world champion</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Consult the complete session breakdown and fixture dates on our <a href="/schedule/">2026/27 World Championship Schedule</a> and check <a href="/schedule/finals-weekend/">Finals Weekend start times</a>.
+        </p>
+      </section>
+
+      <!-- Australian Players Spotlight -->
+      <section class="editorial-guide-section">
+        <h2>Australian Darts on the World Stage</h2>
+        <p>
+          Australian darts fans have a home favourite to follow in <a href="/players/damon-heta/"><strong>Damon Heta</strong> ("The Heat")</a>, Australia's leading PDC star and a regular contender at the sport's biggest televised events. Discover how Australian players stack up on the international stage by inspecting the <a href="/tournament/order-of-merit/">official PDC Order of Merit</a>.
+        </p>
+      </section>
+
+      <!-- Anti-Piracy Warning -->
+      <div class="callout warning-box">
+        <h3>⚠️ Notice: Avoid Unauthorized Australian Streams</h3>
+        <p>
+          Searching online for free darts streams or illicit IPTV links exposes users to aggressive malware popups, credential theft, and sudden stream blackouts during critical match darts. Support the sport and enjoy flawless HD playback by using verified legal rightsholders: <strong>Fox Sports</strong>, <strong>Kayo Sports</strong>, or <strong>PDCTV</strong>.
+        </p>
+      </div>
+
+      <AdSlot slotType="in-feed" id="australia-watch-mid-ad" />
+
+      <!-- Frequently Asked Questions -->
+      <section class="country-faq-section">
+        <h2>Frequently Asked Questions: Watching Darts in Australia</h2>
+        <div class="faq-accordion">
+          <div class="faq-box">
+            <h4>Which TV channel broadcasts the PDC World Darts Championship in Australia?</h4>
+            <p>In Australia, live television rights for the PDC World Darts Championship are held by Fox Sports, broadcast via Foxtel. Fox Sports has carried the PDC in Australia for more than 20 years, and its deal with the PDC runs to at least 2027.</p>
+          </div>
+          <div class="faq-box">
+            <h4>How can I stream the World Darts Championship live in Australia?</h4>
+            <p>Australian fans can stream every session live and on demand via Kayo Sports, which carries Fox Sports' live coverage on phones, tablets, smart TVs, gaming consoles and web browsers. Foxtel subscribers can also stream via Foxtel Go.</p>
+          </div>
+          <div class="faq-box">
+            <h4>Can I watch PDC darts in Australia on PDCTV?</h4>
+            <p>Yes. PDCTV (video.pdc.tv), the PDC's official streaming service, is available to subscribers in Australia as an alternative to Fox Sports and Kayo, with live high-definition streams and access to the official PDC archive.</p>
+          </div>
+          <div class="faq-box">
+            <h4>What time do World Darts Championship matches start in Australia?</h4>
+            <p>Australia's eastern states observe Australian Eastern Daylight Time (AEDT, UTC+11) during December and January, which is 11 hours ahead of London (GMT). Alexandra Palace afternoon sessions start at 23:30 AEDT (12:30 London), while evening sessions begin at 06:00 AEDT the following morning (19:00 London).</p>
+          </div>
+          <div class="faq-box">
+            <h4>When is the World Darts Championship final in Australia?</h4>
+            <p>The World Championship final is played on Sunday 3 January 2027 at 20:00 London time, which is 07:00 AEDT on Monday 4 January 2027 in Sydney, Melbourne, Canberra and Hobart.</p>
+          </div>
+          <div class="faq-box">
+            <h4>Is there a free live stream of the World Darts Championship in Australia?</h4>
+            <p>No. The World Darts Championship is not free-to-air in Australia. Access requires a Foxtel sports subscription, a Kayo Sports subscription, or a PDCTV subscription. Viewers should avoid unauthorized pirate streaming websites due to malware, phishing risks, and frequent connection drops.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Sidebar -->
+    <aside class="country-sidebar">
+      <div class="sidebar-widget">
+        <h3 class="widget-title">Player Dossiers</h3>
+        <p class="sidebar-micro">
+          Follow Australia's premier professional darts player:
+        </p>
+        <ul class="widget-list">
+          <li><a href="/players/damon-heta/">🎯 Damon Heta ("The Heat") Dossier &rarr;</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-widget">
+        <h3 class="widget-title">Other Country Guides</h3>
+        <ul class="widget-list">
+          <li><a href="/watch/new-zealand/">🇳🇿 New Zealand (Sky Sport)</a></li>
+          <li><a href="/watch/uk/">🇬🇧 United Kingdom (Sky Sports)</a></li>
+          <li><a href="/watch/netherlands/">🇳🇱 Netherlands (Viaplay)</a></li>
+          <li><a href="/watch/germany/">🇩🇪 Germany (DAZN &amp; Sport1)</a></li>
+          <li><a href="/watch/czechia/">🇨🇿 Czechia (Nova Sport &amp; Voyo)</a></li>
+          <li><a href="/watch/poland/">🇵🇱 Poland (PDCTV)</a></li>
+          <li><a href="/watch/belgium/">🇧🇪 Belgium (VTM 2 &amp; VTM GO)</a></li>
+          <li><a href="/watch/nordics/">🇸🇪/🇳🇴/🇩🇰 Nordic Region</a></li>
+          <li><a href="/watch/international/">🌍 Rest of World (PDCTV)</a></li>
+          <li><a href="/watch/free-streams/">🆓 Legal Free Streams Guide</a></li>
+        </ul>
+      </div>
+
+      <AdSlot slotType="rectangle" id="australia-sidebar-ad" />
+
+      <div class="sidebar-widget">
+        <h3 class="widget-title">Tournament Quick Links</h3>
+        <ul class="widget-list">
+          <li><a href="/live/">🎯 Match Center &amp; Live Scores</a></li>
+          <li><a href="/schedule/">🗓️ Complete Match Schedule</a></li>
+          <li><a href="/tournament/prize-money/">💰 £5M Prize Money Breakdown</a></li>
+          <li><a href="/tournament/order-of-merit/">📊 PDC Order of Merit</a></li>
+          <li><a href="/venue/">🏛️ Alexandra Palace Spectator Guide</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</BaseLayout>
+
+<style>
+  .country-hero {
+    background: linear-gradient(135deg, #090d16 0%, #1e293b 100%);
+    color: #ffffff;
+    padding: 3rem 0;
+    border-bottom: 2px solid #3b82f6;
+  }
+
+  .hero-badge-group {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 0.85rem;
+    flex-wrap: wrap;
+  }
+
+  .country-hero h1 {
+    font-size: 2.35rem;
+    color: #ffffff;
+    margin-bottom: 0.75rem;
+  }
+
+  .country-lead {
+    font-size: 1.15rem;
+    color: #cbd5e1;
+    max-width: 800px;
+    margin-bottom: 0;
+    line-height: 1.6;
+  }
+
+  .country-layout {
+    display: grid;
+    grid-template-columns: 2.7fr 1fr;
+    gap: 2.5rem;
+    margin-top: 2rem;
+    margin-bottom: 4rem;
+  }
+
+  .summary-box {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1.75rem;
+    margin-bottom: 2.5rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+
+  .summary-box h2 {
+    margin-top: 0;
+    font-size: 1.4rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    font-size: 0.9rem;
+  }
+
+  .detail-label {
+    color: #64748b;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .detail-value {
+    color: #0f172a;
+  }
+
+  .cta-action-area {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    border-top: 1px solid #f1f5f9;
+    padding-top: 1.25rem;
+  }
+
+  .micro-note {
+    font-size: 0.75rem;
+    color: #94a3b8;
+  }
+
+  .editorial-guide-section {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1.75rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+
+  .editorial-guide-section h2 {
+    margin-top: 0;
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    color: #0f172a;
+  }
+
+  .editorial-guide-section h3 {
+    font-size: 1.15rem;
+    color: #1e293b;
+    margin-top: 1.5rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .editorial-guide-section p {
+    color: #334155;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+    font-size: 0.98rem;
+  }
+
+  .editorial-guide-section ul {
+    color: #334155;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+    padding-left: 1.25rem;
+  }
+
+  .editorial-guide-section a {
+    color: #0284c7;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .editorial-guide-section a:hover {
+    color: #0369a1;
+  }
+
+  .device-pill-list {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .device-pill-list li {
+    background: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    padding: 0.4rem 0.85rem;
+    border-radius: 9999px;
+    font-size: 0.82rem;
+    color: #334155;
+    margin: 0;
+  }
+
+  .table-responsive {
+    overflow-x: auto;
+    margin: 1.25rem 0;
+  }
+
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+    text-align: left;
+  }
+
+  .data-table th, .data-table td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  .data-table th {
+    background: #f8fafc;
+    color: #0f172a;
+    font-weight: 700;
+  }
+
+  .warning-box {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    border-radius: 8px;
+    padding: 1.25rem;
+    margin: 2rem 0;
+  }
+
+  .warning-box h3 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+    color: #92400e;
+  }
+
+  .warning-box p {
+    color: #78350f;
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.6;
+  }
+
+  .country-faq-section {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1.75rem;
+    margin-top: 2rem;
+  }
+
+  .country-faq-section h2 {
+    margin-top: 0;
+    font-size: 1.4rem;
+    margin-bottom: 1.25rem;
+    color: #0f172a;
+  }
+
+  .faq-accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .faq-box {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1.25rem;
+  }
+
+  .faq-box h4 {
+    margin-top: 0;
+    margin-bottom: 0.4rem;
+    font-size: 1.05rem;
+    color: #0f172a;
+  }
+
+  .faq-box p {
+    margin-bottom: 0;
+    font-size: 0.9rem;
+    color: #475569;
+    line-height: 1.6;
+  }
+
+  .country-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+  }
+
+  .sidebar-widget {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 1.25rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+
+  .widget-title {
+    font-size: 1rem;
+    margin-top: 0;
+    margin-bottom: 0.85rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #f1f5f9;
+    color: #0f172a;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .sidebar-micro {
+    font-size: 0.82rem;
+    color: #64748b;
+    margin-bottom: 0.75rem;
+    line-height: 1.4;
+  }
+
+  .widget-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .widget-list a {
+    color: #1e293b;
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 500;
+  }
+
+  .widget-list a:hover {
+    color: #0284c7;
+    text-decoration: underline;
+  }
+
+  @media (max-width: 1024px) {
+    .country-layout {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .details-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
