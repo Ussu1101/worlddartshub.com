@@ -1,47 +1,37 @@
 {
-  "tournament_state": "pre_tournament",
+  "tournament_state": "round_two",
   "tournament_edition": "2026/27",
-  "active_phase_name": "Pre-Tournament Build-up & Qualification",
-  "days_until_start": 69,
+  "active_phase_name": "Round Two - Monday 21 December",
+  "days_until_start": 0,
   "start_date": "2026-12-11T19:00:00Z",
   "venue": "Alexandra Palace, London (Great Hall)",
-  "status_badge_text": "Schedule Confirmed • Opens Dec 11",
-  "last_updated": "2026-10-03T07:15:00Z",
+  "status_badge_text": "Round Two - Monday 21 December",
+  "last_updated": "2026-12-21T17:45:00Z",
   "update_frequency": "Twice daily during tournament play (12:00 & 18:30 GMT)",
-  "active_session": null,
-  "todays_matches": [],
+  "active_session": "Monday evening session from 19:00 GMT",
+  "todays_matches": [
+    { "match_id": "mon-eve-m1", "date": "2026-12-21", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Second Round (Best of 5 Sets)", "player_1": "Martin Schindler", "player_2": "Karel Sedlacek", "status": "Scheduled" },
+    { "match_id": "mon-eve-m2", "date": "2026-12-21", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Second Round (Best of 5 Sets)", "player_1": "Joe Hunt", "player_2": "Archie Self", "status": "Scheduled" },
+    { "match_id": "mon-eve-m3", "date": "2026-12-21", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Second Round (Best of 5 Sets)", "player_1": "Luke Humphries", "player_2": "Bradley Brooks", "status": "Scheduled" },
+    { "match_id": "mon-eve-m4", "date": "2026-12-21", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Second Round (Best of 5 Sets)", "player_1": "Nathan Aspinall", "player_2": "Callan Rydz", "status": "Scheduled" }
+  ],
   "current_confirmed_fixtures": [
-    {
-      "match_id": "opening-night-m1",
-      "date": "2026-12-11",
-      "session": "Evening Session",
-      "scheduled_gmt": "19:15",
-      "round": "First Round (Best of 5 Sets)",
-      "player_1": "International Qualifier TBD",
-      "player_2": "ProTour Qualifier TBD",
-      "status": "Scheduled"
-    },
-    {
-      "match_id": "opening-night-m4",
-      "date": "2026-12-11",
-      "session": "Evening Session",
-      "scheduled_gmt": "21:30",
-      "round": "Second Round (Best of 5 Sets)",
-      "player_1": "Defending Champion / Top Seed",
-      "player_2": "Winner Match 1",
-      "status": "Scheduled"
-    }
+    { "match_id": "mon-eve-m1", "date": "2026-12-21", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Second Round (Best of 5 Sets)", "player_1": "Martin Schindler", "player_2": "Karel Sedlacek", "status": "Scheduled" },
+    { "match_id": "mon-eve-m2", "date": "2026-12-21", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Second Round (Best of 5 Sets)", "player_1": "Joe Hunt", "player_2": "Archie Self", "status": "Scheduled" },
+    { "match_id": "mon-eve-m3", "date": "2026-12-21", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Second Round (Best of 5 Sets)", "player_1": "Luke Humphries", "player_2": "Bradley Brooks", "status": "Scheduled" },
+    { "match_id": "mon-eve-m4", "date": "2026-12-21", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Second Round (Best of 5 Sets)", "player_1": "Nathan Aspinall", "player_2": "Callan Rydz", "status": "Scheduled" }
+  ],
+  "recent_results": [
+    { "date": "2026-12-21", "round": "Second Round", "player_1": "Ritchie Edhouse", "player_2": "William O'Connor", "score_1": 3, "score_2": 2 },
+    { "date": "2026-12-21", "round": "Second Round", "player_1": "Krzysztof Ratajski", "player_2": "Christian Perez", "score_1": 3, "score_2": 1 },
+    { "date": "2026-12-21", "round": "Second Round", "player_1": "Adam Gawlas", "player_2": "Charlie Manby", "score_1": 3, "score_2": 1 },
+    { "date": "2026-12-21", "round": "Second Round", "player_1": "Rob Cross", "player_2": "Ricardo Pietreczko", "score_1": 3, "score_2": 0 }
   ],
   "featured_announcements": [
     {
-      "headline": "Capacity Expanded: World Championship Moves to Great Hall",
-      "summary": "The 2026/27 tournament marks the historic move to Alexandra Palace's Great Hall, allowing 5,000+ spectators per session.",
-      "date": "2026-10-03"
-    },
-    {
-      "headline": "See Tickets Official Fan-to-Fan Resale Active",
-      "summary": "Fans seeking tickets must use the official See Tickets resale platform to avoid fraudulent duplicate barcodes.",
-      "date": "2026-10-01"
+      "headline": "Monday afternoon Round Two results",
+      "summary": "Ritchie Edhouse, Krzysztof Ratajski, Adam Gawlas and Rob Cross won their Monday afternoon second-round matches. The evening session from 19:00 GMT features Martin Schindler v Karel Sedlacek, Joe Hunt v Archie Self, Luke Humphries v Bradley Brooks and Nathan Aspinall v Callan Rydz.",
+      "date": "2026-12-21"
     }
   ]
 }
