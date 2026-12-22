@@ -6,7 +6,7 @@
   "start_date": "2026-12-11T19:00:00Z",
   "venue": "Alexandra Palace, London (Great Hall)",
   "status_badge_text": "Round Two - Tuesday 22 December",
-  "last_updated": "2026-12-22T17:30:00Z",
+  "last_updated": "2026-12-22T20:30:00Z",
   "update_frequency": "Twice daily during tournament play (12:00 & 18:30 GMT)",
   "active_session": "Tuesday afternoon session from 12:30 GMT; evening session from 19:00 GMT",
   "todays_matches": [
@@ -14,7 +14,7 @@
     { "match_id": "tue-aft-m2", "date": "2026-12-22", "session": "Afternoon Session", "scheduled_gmt": "12:30", "round": "Second Round (Best of 5 Sets)", "player_1": "(26) Niels Zonneveld", "player_2": "Paolo Nebrida", "status": "Finished", "score": { "sets": [3, 2] }, "winner": "(26) Niels Zonneveld" },
     { "match_id": "tue-aft-m3", "date": "2026-12-22", "session": "Afternoon Session", "scheduled_gmt": "12:30", "round": "Second Round (Best of 5 Sets)", "player_1": "(15) Danny Noppert", "player_2": "Justin Hood", "status": "Finished", "score": { "sets": [1, 3] }, "winner": "Justin Hood" },
     { "match_id": "tue-aft-m4", "date": "2026-12-22", "session": "Afternoon Session", "scheduled_gmt": "12:30", "round": "Second Round (Best of 5 Sets)", "player_1": "(10) Stephen Bunting", "player_2": "Lukas Wenig", "status": "Finished", "score": { "sets": [3, 0] }, "winner": "(10) Stephen Bunting" },
-    { "match_id": "tue-eve-m1", "date": "2026-12-22", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Second Round (Best of 5 Sets)", "player_1": "(23) Dirk van Duijvenbode", "player_2": "Raymond van Barneveld", "status": "Scheduled" },
+    { "match_id": "tue-eve-m1", "date": "2026-12-22", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Second Round (Best of 5 Sets)", "player_1": "(23) Dirk van Duijvenbode", "player_2": "Raymond van Barneveld", "status": "Finished", "score": { "sets": [1, 3] }, "winner": "Raymond van Barneveld" },
     { "match_id": "tue-eve-m2", "date": "2026-12-22", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Second Round (Best of 5 Sets)", "player_1": "(18) Gary Anderson", "player_2": "Michael Smith", "status": "Scheduled" },
     { "match_id": "tue-eve-m3", "date": "2026-12-22", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Second Round (Best of 5 Sets)", "player_1": "(2) Gian van Veen", "player_2": "Henry Coates", "status": "Scheduled" },
     { "match_id": "tue-eve-m4", "date": "2026-12-22", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Second Round (Best of 5 Sets)", "player_1": "(7) Ross Smith", "player_2": "Rob Owen", "status": "Scheduled" }
@@ -24,7 +24,7 @@
     { "match_id": "tue-aft-m2", "date": "2026-12-22", "session": "Afternoon Session", "scheduled_gmt": "12:30", "round": "Second Round (Best of 5 Sets)", "player_1": "(26) Niels Zonneveld", "player_2": "Paolo Nebrida", "status": "Finished", "score": { "sets": [3, 2] }, "winner": "(26) Niels Zonneveld" },
     { "match_id": "tue-aft-m3", "date": "2026-12-22", "session": "Afternoon Session", "scheduled_gmt": "12:30", "round": "Second Round (Best of 5 Sets)", "player_1": "(15) Danny Noppert", "player_2": "Justin Hood", "status": "Finished", "score": { "sets": [1, 3] }, "winner": "Justin Hood" },
     { "match_id": "tue-aft-m4", "date": "2026-12-22", "session": "Afternoon Session", "scheduled_gmt": "12:30", "round": "Second Round (Best of 5 Sets)", "player_1": "(10) Stephen Bunting", "player_2": "Lukas Wenig", "status": "Finished", "score": { "sets": [3, 0] }, "winner": "(10) Stephen Bunting" },
-    { "match_id": "tue-eve-m1", "date": "2026-12-22", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Second Round (Best of 5 Sets)", "player_1": "(23) Dirk van Duijvenbode", "player_2": "Raymond van Barneveld", "status": "Scheduled" },
+    { "match_id": "tue-eve-m1", "date": "2026-12-22", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Second Round (Best of 5 Sets)", "player_1": "(23) Dirk van Duijvenbode", "player_2": "Raymond van Barneveld", "status": "Finished", "score": { "sets": [1, 3] }, "winner": "Raymond van Barneveld" },
     { "match_id": "tue-eve-m2", "date": "2026-12-22", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Second Round (Best of 5 Sets)", "player_1": "(18) Gary Anderson", "player_2": "Michael Smith", "status": "Scheduled" },
     { "match_id": "tue-eve-m3", "date": "2026-12-22", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Second Round (Best of 5 Sets)", "player_1": "(2) Gian van Veen", "player_2": "Henry Coates", "status": "Scheduled" },
     { "match_id": "tue-eve-m4", "date": "2026-12-22", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Second Round (Best of 5 Sets)", "player_1": "(7) Ross Smith", "player_2": "Rob Owen", "status": "Scheduled" }
@@ -41,12 +41,13 @@
     { "date": "2026-12-22", "round": "Second Round", "player_1": "(31) Daryl Gurney", "player_2": "Mensur Suljovic", "score_1": 3, "score_2": 2 },
     { "date": "2026-12-22", "round": "Second Round", "player_1": "(26) Niels Zonneveld", "player_2": "Paolo Nebrida", "score_1": 3, "score_2": 2 }, 
     { "date": "2026-12-22", "round": "Second Round", "player_1": "Justin Hood", "player_2": "(15) Danny Noppert", "score_1": 3, "score_2": 1 },
-    { "date": "2026-12-22", "round": "Second Round", "player_1": "(10) Stephen Bunting", "player_2": "Lukas Wenig", "score_1": 3, "score_2": 0 }
+    { "date": "2026-12-22", "round": "Second Round", "player_1": "(10) Stephen Bunting", "player_2": "Lukas Wenig", "score_1": 3, "score_2": 0 }, 
+    { "date": "2026-12-22", "round": "Second Round", "player_1": "(23) Dirk van Duijvenbode", "player_2": "Raymond van Barneveld", "score_1": 1, "score_2": 3 }
   ],
   "featured_announcements": [
     {
-      "headline": "Gurney, Zonneveld, Hood and Bunting through on Tuesday afternoon",
-      "summary": "Tuesday 22 December afternoon: (31) Daryl Gurney came from two sets down to beat Mensur Suljovic 3-2 and will play (2) Gian van Veen or Henry Coates in round three, and (26) Niels Zonneveld beat Paolo Nebrida 3-2 in a deciding set and will play (7) Ross Smith or Rob Owen in round three. Justin Hood beat (15) Danny Noppert 3-1 and will play (18) Gary Anderson or Michael Smith in round three, and (10) Stephen Bunting beat Lukas Wenig 3-0 and will play (23) Dirk van Duijvenbode or Raymond van Barneveld in round three. Evening from 19:00 GMT: (23) Dirk van Duijvenbode v Raymond van Barneveld, (18) Gary Anderson v Michael Smith, (2) Gian van Veen v Henry Coates, (7) Ross Smith v Rob Owen.",
+      "headline": "van Barneveld through on Tuesday evening; Gurney, Zonneveld, Hood and Bunting through in the afternoon",
+      "summary": "Tuesday 22 December evening: Raymond van Barneveld beat (23) Dirk van Duijvenbode 3-1 and will play (10) Stephen Bunting in round three. Afternoon: (31) Daryl Gurney came from two sets down to beat Mensur Suljovic 3-2 and will play (2) Gian van Veen or Henry Coates in round three, and (26) Niels Zonneveld beat Paolo Nebrida 3-2 in a deciding set and will play (7) Ross Smith or Rob Owen in round three. Justin Hood beat (15) Danny Noppert 3-1 and will play (18) Gary Anderson or Michael Smith in round three, and (10) Stephen Bunting beat Lukas Wenig 3-0 and will play Raymond van Barneveld in round three. Still to come this evening: (18) Gary Anderson v Michael Smith, (2) Gian van Veen v Henry Coates, (7) Ross Smith v Rob Owen.",
       "date": "2026-12-22"
     }
   ]
