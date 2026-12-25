@@ -1,0 +1,191 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import VerificationBadge from '../../components/VerificationBadge.astro';
+
+const pageTitle = "Who Is Left in the World Darts Championship 2026/27? Last 32 at Christmas";
+const pageDescription = "32 players are left in the 2026/27 PDC World Darts Championship at the Christmas break: the full last-32 list, the 15 seeds already out, and the round-three ties from 27 December.";
+const siteUrl = "https://worlddartshub.com";
+const canonicalUrl = `${siteUrl}/tournament/who-is-left-world-darts-championship/`;
+
+const breadcrumbItems = [
+  { name: 'Home', url: '/' },
+  { name: 'Tournament', url: '/tournament/world-darts-championship/' },
+  { name: 'Who Is Left?' }
+];
+
+const faqItems = [
+  {
+    q: "How many players are left in the World Darts Championship 2026/27?",
+    a: "32 players are left at the Christmas break. Round two finished on Wednesday 23 December 2026, and round three runs from Sunday 27 to Tuesday 29 December 2026 at Alexandra Palace."
+  },
+  {
+    q: "How many seeds are still in the World Darts Championship?",
+    a: "17 of the 32 seeds are still in. 15 seeds were eliminated in the first two rounds, and only seven of the world's top 16 reached round three."
+  },
+  {
+    q: "When does the World Darts Championship resume after Christmas?",
+    a: "Play resumes on Sunday 27 December 2026 with round three, played as best of seven sets. Afternoon sessions start at 12:30 GMT and evening sessions at 19:00 GMT."
+  }
+];
+
+const pageSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": `${canonicalUrl}#webpage`,
+      "url": canonicalUrl,
+      "name": pageTitle,
+      "description": pageDescription,
+      "isPartOf": { "@type": "WebSite", "@id": `${siteUrl}/#website`, "name": "World Darts Hub", "url": `${siteUrl}/` }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${canonicalUrl}#breadcrumb`,
+      "itemListElement": breadcrumbItems.map((item, index) => ({
+        "@type": "ListItem", "position": index + 1, "name": item.name,
+        "item": item.url ? `${siteUrl}${item.url}` : canonicalUrl
+      }))
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${canonicalUrl}#faq`,
+      "mainEntity": faqItems.map((item) => ({
+        "@type": "Question", "name": item.q,
+        "acceptedAnswer": { "@type": "Answer", "text": item.a }
+      }))
+    }
+  ]
+};
+---
+
+<BaseLayout title={pageTitle} description={pageDescription} canonicalUrl={canonicalUrl} schema={pageSchema}>
+  <Breadcrumbs items={breadcrumbItems} />
+
+  <header class="left-hero">
+    <div class="container">
+      <div class="badge-group">
+        <span class="badge badge-accent">CHRISTMAS BREAK</span>
+        <span class="badge">32 PLAYERS LEFT</span>
+        <span class="badge badge-outline">17 SEEDS STILL IN</span>
+      </div>
+      <h1>Who Is Left in the World Darts Championship 2026/27?</h1>
+      <p class="hero-lead">
+        The <a href="/tournament/world-darts-championship/">2026/27 PDC World Darts Championship</a> paused for its
+        three-day Christmas break (24–26 December) with <strong>32 players left</strong> at Alexandra Palace.
+        Here is the full last-32 picture: who survived, which seeds are already out, and what happens next.
+      </p>
+      <div class="hero-meta-bar">
+        <VerificationBadge verifiedDate="25 December 2026" topic="the Christmas-break last 32, checked against Sky Sports and Radio Times" />
+        <div class="stat-pill"><span class="stat-label">Players Left</span><span class="stat-value">32</span></div>
+        <div class="stat-pill"><span class="stat-label">Seeds Out</span><span class="stat-value">15 of 32</span></div>
+        <div class="stat-pill"><span class="stat-label">Play Resumes</span><span class="stat-value">Sun 27 Dec</span></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container page-layout">
+    <article class="main-content">
+      <section class="content-section">
+        <h2>The Christmas-Break Picture</h2>
+        <p>
+          Round two finished on Wednesday 23 December, when Max Hopp, Cam Crabtree, Michael van Gerwen and
+          Dave Chisnall took the last four round-three places. That left 32 players from the original
+          128-player field, with 17 seeds still alive and only seven of the world's top 16 through to the
+          post-Christmas rounds: Luke Littler (1), Gian van Veen (2), Luke Humphries (4), Michael van Gerwen (6),
+          Ross Smith (7), Stephen Bunting (10) and Martin Schindler (12).
+        </p>
+        <p>
+          Van Gerwen reached round three despite playing through the opening rounds with swelling around his
+          eye, and has played down any fear that the problem could force him to withdraw. He faces Ryan Joyce
+          (27) in the last round-three tie, on Tuesday 29 December.
+        </p>
+      </section>
+
+      <section class="content-section">
+        <h2>Round Three: The Full Last-32 Ties</h2>
+        <p>Round three is played as <strong>best of seven sets</strong>, one step longer than the pre-Christmas rounds. Afternoon sessions start at 12:30 GMT and evening sessions at 19:00 GMT. Full session details are on our <a href="/schedule/">schedule page</a> and the <a href="/draw/2026-27/">draw tracker</a>.</p>
+        <h3>Sunday 27 December</h3>
+        <ul class="bullet-list">
+          <li>Afternoon: Adam Gawlas v (20) Jermaine Wattimena; Cor Dekker v (17) Kevin Doets; Callan Rydz v (24) Rob Cross</li>
+          <li>Evening: (12) Martin Schindler v (21) Krzysztof Ratajski; Beau Greaves v Jack Drayton; (1) Luke Littler v Scott Williams</li>
+        </ul>
+        <h3>Monday 28 December</h3>
+        <ul class="bullet-list">
+          <li>Afternoon: Alan Soutar v (30) Niko Springer; Archie Self v (28) Andrew Gilding; Justin Hood v (18) Gary Anderson</li>
+          <li>Evening: (7) Ross Smith v (26) Niels Zonneveld; (4) Luke Humphries v Ritchie Edhouse; (2) Gian van Veen v (31) Daryl Gurney</li>
+        </ul>
+        <h3>Tuesday 29 December</h3>
+        <ul class="bullet-list">
+          <li>Afternoon: Cam Crabtree v Man Lok Leung; Max Hopp v Dave Chisnall; (10) Stephen Bunting v Raymond van Barneveld</li>
+          <li>Evening: (6) Michael van Gerwen v (27) Ryan Joyce, followed by the first two round-four matches</li>
+        </ul>
+        <p>
+          Beau Greaves' run is one of the stories of the tournament so far: her round-two win over Gabriel
+          Clemens took her into round three, equalling Fallon Sherrock's run to that stage. See our
+          <a href="/tournament/women-at-the-worlds/">women at the Worlds guide</a> for the full background.
+        </p>
+      </section>
+
+      <section class="content-section">
+        <h2>The 15 Seeds Already Out</h2>
+        <p>
+          Almost half the seeded field fell before Christmas. The eliminated seeds are Gerwyn Price (3),
+          Jonny Clayton (5), James Wade (8), Nathan Aspinall (9), Wessel Nijman (11), Josh Rock (13),
+          Ryan Searle (14), Danny Noppert (15), Chris Dobey (16), Luke Woodhouse (19), Damon Heta (22),
+          Dirk van Duijvenbode (23), Cameron Menzies (25), William O'Connor (29) and Joe Cullen (32).
+          Price and Clayton both went out in round one, while Nijman, Searle, Woodhouse and Heta all lost
+          on the final pre-Christmas day.
+        </p>
+      </section>
+
+      <section class="content-section faq-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          {faqItems.map((item) => (
+            <div class="faq-item"><h3>{item.q}</h3><p>{item.a}</p></div>
+          ))}
+        </div>
+      </section>
+
+      <section class="content-section internal-hub-cluster">
+        <h2>Related Coverage</h2>
+        <div class="grid-2">
+          <a href="/live/" class="cluster-link-card"><h3>Match Centre &amp; Order of Play</h3><p>Session times and verified results, updated as the tournament resumes.</p></a>
+          <a href="/draw/2026-27/" class="cluster-link-card"><h3>2026/27 Draw Tracker</h3><p>Every result so far and the bracket quarters in full.</p></a>
+          <a href="/schedule/" class="cluster-link-card"><h3>Full Schedule</h3><p>Every session from round three to the final on 3 January 2027.</p></a>
+          <a href="/tournament/world-darts-championship/" class="cluster-link-card"><h3>World Championship Hub</h3><p>Dates, format and key tournament facts for Alexandra Palace.</p></a>
+        </div>
+      </section>
+    </article>
+  </div>
+</BaseLayout>
+
+<style>
+  .left-hero { background: linear-gradient(135deg, #090d16 0%, #1e293b 100%); color: #ffffff; padding: 3.5rem 0 3rem; border-bottom: 3px solid #f59e0b; }
+  .badge-group { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: wrap; }
+  .left-hero h1 { font-size: 2.6rem; line-height: 1.15; margin-bottom: 1rem; color: #ffffff; }
+  .hero-lead { font-size: 1.15rem; color: #cbd5e1; max-width: 820px; line-height: 1.6; margin-bottom: 1.75rem; }
+  .hero-lead a { color: #fbbf24; }
+  .hero-meta-bar { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; background: rgba(255,255,255,0.06); padding: 1rem 1.25rem; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1); }
+  .stat-pill { display: flex; flex-direction: column; padding: 0 0.75rem; border-left: 1px solid rgba(255,255,255,0.2); }
+  .stat-label { font-size: 0.75rem; text-transform: uppercase; color: #94a3b8; letter-spacing: 0.05em; }
+  .stat-value { font-size: 1.15rem; font-weight: 700; color: #fbbf24; }
+  .page-layout { margin-top: 2.5rem; margin-bottom: 4rem; }
+  .content-section { margin-bottom: 2.5rem; }
+  .content-section h2 { font-size: 1.7rem; margin-bottom: 1rem; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.5rem; }
+  .content-section h3 { font-size: 1.15rem; color: #0f172a; margin: 1.25rem 0 0.5rem; }
+  .content-section p { color: #334155; line-height: 1.65; }
+  .bullet-list { padding-left: 1.5rem; color: #334155; line-height: 1.65; }
+  .bullet-list li { margin-bottom: 0.5rem; }
+  .faq-list { display: flex; flex-direction: column; gap: 1.25rem; margin-top: 1rem; }
+  .faq-item { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 1.25rem 1.5rem; }
+  .faq-item h3 { margin-top: 0; }
+  .faq-item p { margin-bottom: 0; }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; margin-top: 1.25rem; }
+  .cluster-link-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 1.25rem; text-decoration: none; color: inherit; display: block; }
+  .cluster-link-card h3 { margin-top: 0; }
+  .cluster-link-card p { font-size: 0.9rem; color: #64748b; margin-bottom: 0; }
+  @media (max-width: 900px) { .left-hero h1 { font-size: 2.1rem; } }
+</style>
