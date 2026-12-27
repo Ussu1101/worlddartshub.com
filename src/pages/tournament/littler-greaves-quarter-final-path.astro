@@ -1,0 +1,187 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import VerificationBadge from '../../components/VerificationBadge.astro';
+
+const pageTitle = "Can Luke Littler Play Beau Greaves? Quarter-Final Path Explained";
+const pageDescription = "Luke Littler and Beau Greaves are two wins each from a World Darts Championship quarter-final on 1 January. Their Sunday 27 December ties, fourth-round opponents and head-to-head.";
+const siteUrl = "https://worlddartshub.com";
+const canonicalUrl = `${siteUrl}/tournament/littler-greaves-quarter-final-path/`;
+
+const breadcrumbItems = [
+  { name: 'Home', url: '/' },
+  { name: 'Tournament', url: '/tournament/world-darts-championship/' },
+  { name: 'Littler v Greaves Path' }
+];
+
+const faqItems = [
+  {
+    q: "Can Luke Littler play Beau Greaves at the World Darts Championship?",
+    a: "Yes, but only in the quarter-finals on Friday 1 January 2027, and only if both win their third-round and fourth-round matches. They are in the same quarter of the draw, so they cannot meet earlier."
+  },
+  {
+    q: "Who do Littler and Greaves play on Sunday 27 December?",
+    a: "Both play in the evening session from 19:00 GMT on Sunday 27 December 2026. Beau Greaves plays Jack Drayton second on, then defending champion Luke Littler plays Scott Williams third on. Round three is best of seven sets."
+  },
+  {
+    q: "Who would they play in round four?",
+    a: "If Greaves beats Drayton she faces the winner of Callan Rydz v (24) Rob Cross. If Littler beats Williams he faces the winner of Cor Dekker v (17) Kevin Doets. Round four is played on 29 and 30 December, also best of seven sets."
+  },
+  {
+    q: "What is the Littler v Greaves head-to-head?",
+    a: "Littler leads Greaves 3-1 across their four competitive meetings. In their first televised meeting, at the Grand Slam of Darts in November, Littler won 5-2 averaging 109.97 to Greaves' 103.82."
+  }
+];
+
+const pageSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": `${canonicalUrl}#webpage`,
+      "url": canonicalUrl,
+      "name": pageTitle,
+      "description": pageDescription,
+      "isPartOf": { "@type": "WebSite", "@id": `${siteUrl}/#website`, "name": "World Darts Hub", "url": `${siteUrl}/` }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${canonicalUrl}#breadcrumb`,
+      "itemListElement": breadcrumbItems.map((item, index) => ({
+        "@type": "ListItem", "position": index + 1, "name": item.name,
+        "item": item.url ? `${siteUrl}${item.url}` : canonicalUrl
+      }))
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${canonicalUrl}#faq`,
+      "mainEntity": faqItems.map((item) => ({
+        "@type": "Question", "name": item.q,
+        "acceptedAnswer": { "@type": "Answer", "text": item.a }
+      }))
+    }
+  ]
+};
+---
+
+<BaseLayout title={pageTitle} description={pageDescription} canonicalUrl={canonicalUrl} schema={pageSchema}>
+  <Breadcrumbs items={breadcrumbItems} />
+
+  <header class="break-hero">
+    <div class="container">
+      <div class="badge-group">
+        <span class="badge badge-accent">QUARTER-FINAL PATH</span>
+        <span class="badge">SUNDAY 27 DEC EVENING</span>
+        <span class="badge badge-outline">TWO WINS EACH AWAY</span>
+      </div>
+      <h1>Can Luke Littler Play Beau Greaves at Ally Pally?</h1>
+      <p class="hero-lead">
+        Yes — but not yet. Defending champion Luke Littler and Beau Greaves are in the same quarter of the
+        <a href="/tournament/world-darts-championship/">2026/27 World Darts Championship</a> draw, so the
+        earliest they can meet is the quarter-finals on New Year's Day. Both must win twice first, starting
+        on Sunday evening, 27 December.
+      </p>
+      <div class="hero-meta-bar">
+        <VerificationBadge verifiedDate="27 December 2026" topic="the Littler and Greaves quarter-final path, checked against Sky Sports and Paddy Power News" />
+        <div class="stat-pill"><span class="stat-label">Sunday Evening</span><span class="stat-value">19:00 GMT</span></div>
+        <div class="stat-pill"><span class="stat-label">Possible Meeting</span><span class="stat-value">QF, 1 Jan</span></div>
+        <div class="stat-pill"><span class="stat-label">Head-to-Head</span><span class="stat-value">Littler 3–1</span></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container page-layout">
+    <article class="main-content">
+      <section class="content-section">
+        <h2>Sunday Night: Two Separate Matches</h2>
+        <p>
+          Littler and Greaves do not play each other on Sunday. Greaves is second on in the evening session
+          (19:00 GMT start) against debutant Jack Drayton, the 20-year-old from Fleetwood who beat
+          (25) Cameron Menzies and Jeffrey de Graaf to get here. Littler closes the night against
+          Scott Williams, who beat (32) Joe Cullen 3–0 in round two. Round three is
+          <strong>best of seven sets</strong> — four sets wins — live in the UK on Sky Sports Darts.
+          See our <a href="/live/">match centre</a> for the full order of play.
+        </p>
+        <p>
+          Greaves, the Women's World Matchplay champion, beat (8) James Wade 3–0 in round one — becoming
+          only the second woman after Fallon Sherrock to win a match at this championship — then came from
+          2–0 down to beat Gabriel Clemens 3–2, winning nine legs in a row. One more win would make her the
+          first woman to reach the last 16. Littler, chasing a third straight world title, beat
+          Christian Kist and Adam Sevada, both 3–0, and is yet to drop a set.
+        </p>
+      </section>
+
+      <section class="content-section">
+        <h2>The Two Wins Each of Them Needs</h2>
+        <ul class="bullet-list">
+          <li><strong>Greaves' path:</strong> beat Jack Drayton on Sunday, then beat the winner of Callan Rydz v (24) Rob Cross (played Sunday afternoon) in round four on 29 or 30 December.</li>
+          <li><strong>Littler's path:</strong> beat Scott Williams on Sunday, then beat the winner of Cor Dekker v (17) Kevin Doets (also Sunday afternoon) in round four.</li>
+          <li><strong>The meeting:</strong> if both come through, they meet in the quarter-finals on Friday 1 January 2027, best of nine sets. If either loses, there is no Littler v Greaves match at this championship.</li>
+        </ul>
+        <p>
+          That is why Sunday matters beyond the two results themselves: all four third-round ties in this
+          quarter are played on the same day, so by Sunday night fans will know exactly who stands between
+          Littler, Greaves and a New Year's Day showdown. The full bracket is on our
+          <a href="/draw/2026-27/">draw tracker</a>.
+        </p>
+      </section>
+
+      <section class="content-section">
+        <h2>Have Littler and Greaves Played Before?</h2>
+        <p>
+          Yes, four times competitively, and Littler leads 3–1. Their first televised meeting came at the
+          Grand Slam of Darts in November, when Littler won 5–2 with a 109.97 average to Greaves' 103.82 —
+          elite scoring from both, which is exactly why a best-of-nine-sets meeting at Alexandra Palace
+          would be one of the matches of the tournament. Greaves herself has noted she is already being
+          asked about meeting Littler in the quarter-finals, while stressing her focus is on Drayton first.
+        </p>
+      </section>
+
+      <section class="content-section faq-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          {faqItems.map((item) => (
+            <div class="faq-item"><h3>{item.q}</h3><p>{item.a}</p></div>
+          ))}
+        </div>
+      </section>
+
+      <section class="content-section internal-hub-cluster">
+        <h2>Related Coverage</h2>
+        <div class="grid-2">
+          <a href="/tournament/who-is-left-world-darts-championship/" class="cluster-link-card"><h3>Who Is Left? Last 32</h3><p>The 32 players left, the seeds out, and every round-three tie.</p></a>
+          <a href="/live/" class="cluster-link-card"><h3>Match Centre &amp; Order of Play</h3><p>Sunday's sessions and verified results as they finish.</p></a>
+          <a href="/draw/2026-27/" class="cluster-link-card"><h3>2026/27 Draw Tracker</h3><p>Every result so far and the bracket quarters in full.</p></a>
+          <a href="/tournament/women-at-the-worlds/" class="cluster-link-card"><h3>Women at the Worlds</h3><p>Greaves, Ashton, Sherrock and the women at Alexandra Palace.</p></a>
+        </div>
+      </section>
+    </article>
+  </div>
+</BaseLayout>
+
+<style>
+  .break-hero { background: linear-gradient(135deg, #090d16 0%, #1e293b 100%); color: #ffffff; padding: 3.5rem 0 3rem; border-bottom: 3px solid #f59e0b; }
+  .badge-group { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: wrap; }
+  .break-hero h1 { font-size: 2.6rem; line-height: 1.15; margin-bottom: 1rem; color: #ffffff; }
+  .hero-lead { font-size: 1.15rem; color: #cbd5e1; max-width: 820px; line-height: 1.6; margin-bottom: 1.75rem; }
+  .hero-lead a { color: #fbbf24; }
+  .hero-meta-bar { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; background: rgba(255,255,255,0.06); padding: 1rem 1.25rem; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1); }
+  .stat-pill { display: flex; flex-direction: column; padding: 0 0.75rem; border-left: 1px solid rgba(255,255,255,0.2); }
+  .stat-label { font-size: 0.75rem; text-transform: uppercase; color: #94a3b8; letter-spacing: 0.05em; }
+  .stat-value { font-size: 1.15rem; font-weight: 700; color: #fbbf24; }
+  .page-layout { margin-top: 2.5rem; margin-bottom: 4rem; }
+  .content-section { margin-bottom: 2.5rem; }
+  .content-section h2 { font-size: 1.7rem; margin-bottom: 1rem; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.5rem; }
+  .content-section p { color: #334155; line-height: 1.65; }
+  .bullet-list { padding-left: 1.5rem; color: #334155; line-height: 1.65; }
+  .bullet-list li { margin-bottom: 0.5rem; }
+  .faq-list { display: flex; flex-direction: column; gap: 1.25rem; margin-top: 1rem; }
+  .faq-item { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 1.25rem 1.5rem; }
+  .faq-item h3 { margin-top: 0; }
+  .faq-item p { margin-bottom: 0; }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; margin-top: 1.25rem; }
+  .cluster-link-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 1.25rem; text-decoration: none; color: inherit; display: block; }
+  .cluster-link-card h3 { margin-top: 0; }
+  .cluster-link-card p { font-size: 0.9rem; color: #64748b; margin-bottom: 0; }
+  @media (max-width: 900px) { .break-hero h1 { font-size: 2.1rem; } }
+</style>
