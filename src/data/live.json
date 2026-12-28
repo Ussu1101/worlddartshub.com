@@ -6,14 +6,14 @@
   "start_date": "2026-12-11T19:00:00Z",
   "venue": "Alexandra Palace, London (Great Hall)",
   "status_badge_text": "Round Three - Monday 28 December",
-  "last_updated": "2026-12-28T16:30:00Z",
+  "last_updated": "2026-12-28T20:30:00Z",
   "update_frequency": "Twice daily during tournament play (12:00 & 18:30 GMT)",
-  "active_session": "Round three Monday 28 December afternoon complete: Alan Soutar beat (30) Niko Springer 4-1; (28) Andrew Gilding beat Archie Self 4-2; (18) Gary Anderson beat Justin Hood 4-1; evening 19:00 GMT (7) Ross Smith v (26) Niels Zonneveld, (4) Luke Humphries v Ritchie Edhouse, (2) Gian van Veen v (31) Daryl Gurney",
+  "active_session": "Round three Monday 28 December afternoon complete: Alan Soutar beat (30) Niko Springer 4-1; (28) Andrew Gilding beat Archie Self 4-2; (18) Gary Anderson beat Justin Hood 4-1; evening (7) Ross Smith beat (26) Niels Zonneveld 4-1; still to come (4) Luke Humphries v Ritchie Edhouse, (2) Gian van Veen v (31) Daryl Gurney",
   "todays_matches": [
     {"match_id": "mon-aft-m1", "date": "2026-12-28", "session": "Afternoon Session", "scheduled_gmt": "12:30", "round": "Third Round (Best of 7 Sets)", "player_1": "Alan Soutar", "player_2": "(30) Niko Springer", "status": "finished", "score": {"sets": [4, 1]}, "winner": "Alan Soutar"},
     {"match_id": "mon-aft-m2", "date": "2026-12-28", "session": "Afternoon Session", "scheduled_gmt": "12:30", "round": "Third Round (Best of 7 Sets)", "player_1": "Archie Self", "player_2": "(28) Andrew Gilding", "status": "finished", "score": {"sets": [2, 4]}, "winner": "(28) Andrew Gilding"},
     {"match_id": "mon-aft-m3", "date": "2026-12-28", "session": "Afternoon Session", "scheduled_gmt": "12:30", "round": "Third Round (Best of 7 Sets)", "player_1": "Justin Hood", "player_2": "(18) Gary Anderson", "status": "finished", "score": {"sets": [1, 4]}, "winner": "(18) Gary Anderson"},
-    {"match_id": "mon-eve-m1", "date": "2026-12-28", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Third Round (Best of 7 Sets)", "player_1": "(7) Ross Smith", "player_2": "(26) Niels Zonneveld", "status": "Scheduled"},
+    {"match_id": "mon-eve-m1", "date": "2026-12-28", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Third Round (Best of 7 Sets)", "player_1": "(7) Ross Smith", "player_2": "(26) Niels Zonneveld", "status": "finished", "score": {"sets": [4, 1]}, "winner": "(7) Ross Smith"},
     {"match_id": "mon-eve-m2", "date": "2026-12-28", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Third Round (Best of 7 Sets)", "player_1": "(4) Luke Humphries", "player_2": "Ritchie Edhouse", "status": "Scheduled"},
     {"match_id": "mon-eve-m3", "date": "2026-12-28", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Third Round (Best of 7 Sets)", "player_1": "(2) Gian van Veen", "player_2": "(31) Daryl Gurney", "status": "Scheduled"}
   ],
@@ -21,7 +21,7 @@
     {"match_id": "mon-aft-m1", "date": "2026-12-28", "session": "Afternoon Session", "scheduled_gmt": "12:30", "round": "Third Round (Best of 7 Sets)", "player_1": "Alan Soutar", "player_2": "(30) Niko Springer", "status": "finished", "score": {"sets": [4, 1]}, "winner": "Alan Soutar"},
     {"match_id": "mon-aft-m2", "date": "2026-12-28", "session": "Afternoon Session", "scheduled_gmt": "12:30", "round": "Third Round (Best of 7 Sets)", "player_1": "Archie Self", "player_2": "(28) Andrew Gilding", "status": "finished", "score": {"sets": [2, 4]}, "winner": "(28) Andrew Gilding"},
     {"match_id": "mon-aft-m3", "date": "2026-12-28", "session": "Afternoon Session", "scheduled_gmt": "12:30", "round": "Third Round (Best of 7 Sets)", "player_1": "Justin Hood", "player_2": "(18) Gary Anderson", "status": "finished", "score": {"sets": [1, 4]}, "winner": "(18) Gary Anderson"},
-    {"match_id": "mon-eve-m1", "date": "2026-12-28", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Third Round (Best of 7 Sets)", "player_1": "(7) Ross Smith", "player_2": "(26) Niels Zonneveld", "status": "Scheduled"},
+    {"match_id": "mon-eve-m1", "date": "2026-12-28", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Third Round (Best of 7 Sets)", "player_1": "(7) Ross Smith", "player_2": "(26) Niels Zonneveld", "status": "finished", "score": {"sets": [4, 1]}, "winner": "(7) Ross Smith"},
     {"match_id": "mon-eve-m2", "date": "2026-12-28", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Third Round (Best of 7 Sets)", "player_1": "(4) Luke Humphries", "player_2": "Ritchie Edhouse", "status": "Scheduled"},
     {"match_id": "mon-eve-m3", "date": "2026-12-28", "session": "Evening Session", "scheduled_gmt": "19:00", "round": "Third Round (Best of 7 Sets)", "player_1": "(2) Gian van Veen", "player_2": "(31) Daryl Gurney", "status": "Scheduled"}
   ],
